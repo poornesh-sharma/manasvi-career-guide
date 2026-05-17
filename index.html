@@ -1,0 +1,1332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Career Guide 2025 — 337 Careers · 28 Families</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--sb:#1A1D2E;--sbt:#CBD5E1;--bg:#F5F6F8;--tp:#111827;--ts:#6B7280;--tt:#9CA3AF;--bd:#E5E7EB;--bd2:#D1D5DB;--bf:#2563EB;--bi:#D97706;--be:#16A34A;--ba:#7C3AED;}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Inter',-apple-system,sans-serif;background:var(--bg);display:flex;height:100vh;overflow:hidden;color:var(--tp);font-size:14px}
+#sb{width:265px;min-width:265px;background:var(--sb);display:flex;flex-direction:column;height:100vh;overflow:hidden}
+.sb-hd{padding:14px 13px 11px;border-bottom:1px solid rgba(255,255,255,.07)}
+.sb-title{font-size:13px;font-weight:600;color:#F1F5F9;margin-bottom:2px}
+.sb-sub{font-size:10px;color:#64748B;line-height:1.4}
+.sb-stats{display:flex;gap:8px;margin-top:9px}
+.sb-stat{flex:1;text-align:center;background:rgba(255,255,255,.04);border-radius:6px;padding:5px 3px}
+.sb-n{font-size:16px;font-weight:600;color:#F1F5F9}
+.sb-l{font-size:9px;color:#64748B;margin-top:1px}
+.fam-nav{flex:1;overflow-y:auto;padding:5px 0}
+.fam-nav::-webkit-scrollbar{width:3px}
+.fam-nav::-webkit-scrollbar-thumb{background:#374151;border-radius:2px}
+.fn-item{display:flex;align-items:center;gap:7px;padding:6px 13px;cursor:pointer;border-left:2px solid transparent;transition:background .1s}
+.fn-item:hover{background:rgba(255,255,255,.04)}
+.fn-item.active{background:rgba(59,130,246,.12);border-left-color:#3B82F6}
+.fn-dot{width:7px;height:7px;border-radius:50%;flex-shrink:0}
+.fn-name{flex:1;font-size:11px;color:var(--sbt);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.fn-item.active .fn-name{color:#93C5FD}
+.fn-ct{font-size:10px;color:#475569;background:rgba(255,255,255,.06);padding:1px 5px;border-radius:8px;flex-shrink:0}
+.sb-ft{padding:9px 13px;border-top:1px solid rgba(255,255,255,.07);display:flex;flex-direction:column;gap:5px}
+.sb-fav-ct{font-size:11px;color:#64748B;text-align:center;padding:3px 0}
+.sb-fav-ct span{color:#F59E0B;font-weight:600}
+.btn-sb{width:100%;padding:7px;border:1px solid rgba(255,255,255,.1);border-radius:6px;background:rgba(255,255,255,.05);color:#CBD5E1;font-size:11px;cursor:pointer;font-family:inherit;transition:background .1s}
+.btn-sb:hover{background:rgba(255,255,255,.09)}
+.btn-sb.prim{background:#2563EB;border-color:#2563EB;color:#fff}
+.btn-sb.warn{background:rgba(245,158,11,.15);border-color:rgba(245,158,11,.3);color:#FCD34D}
+#main{flex:1;display:flex;flex-direction:column;height:100vh;overflow:hidden;min-width:0}
+#ctrl{background:#fff;border-bottom:1px solid var(--bd);padding:9px 15px;flex-shrink:0}
+.sr{display:flex;gap:7px;margin-bottom:7px;align-items:center}
+#srch{flex:1;padding:7px 11px;border:1px solid var(--bd);border-radius:7px;font-size:13px;font-family:inherit;background:#F9FAFB;color:var(--tp)}
+#srch:focus{outline:none;border-color:#3B82F6;background:#fff}
+#srch::placeholder{color:var(--tt)}
+.scount{font-size:11px;color:var(--tt);white-space:nowrap}
+.fr{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.fg{display:flex;align-items:center;gap:4px}
+.flbl{font-size:10px;color:var(--tt);white-space:nowrap;font-weight:500}
+.chips{display:flex;gap:3px;flex-wrap:wrap}
+.chip{font-size:10.5px;padding:3px 8px;border-radius:12px;border:1px solid var(--bd);background:#fff;color:var(--ts);cursor:pointer;transition:all .1s;white-space:nowrap;font-family:inherit}
+.chip:hover{border-color:#3B82F6;color:#2563EB}
+.chip.on{background:#EFF6FF;border-color:#3B82F6;color:#1D4ED8;font-weight:500}
+#fh{padding:11px 15px 9px;background:#fff;border-bottom:1px solid var(--bd);flex-shrink:0;display:flex;align-items:center;gap:10px}
+.fh-icon{font-size:21px;flex-shrink:0}
+.fh-info{flex:1;min-width:0}
+.fh-name{font-size:14px;font-weight:600;color:var(--tp);margin-bottom:2px}
+.fh-desc{font-size:11px;color:var(--ts)}
+.fh-ct{font-size:11px;color:var(--tt);background:#F3F4F6;padding:3px 10px;border-radius:10px;flex-shrink:0}
+#lgd{display:flex;gap:10px;padding:6px 15px;background:#FAFAFA;border-bottom:1px solid var(--bd);flex-shrink:0;flex-wrap:wrap}
+.lg{display:flex;align-items:center;gap:4px;font-size:10px;color:var(--ts)}
+.lgd{width:8px;height:8px;border-radius:2px;flex-shrink:0}
+#cl{flex:1;overflow-y:auto;padding:9px 13px 20px}
+#cl::-webkit-scrollbar{width:5px}
+#cl::-webkit-scrollbar-thumb{background:#D1D5DB;border-radius:3px}
+.cc{background:#fff;border:1.5px solid var(--bd);border-radius:10px;margin-bottom:6px;overflow:hidden;transition:border-color .12s,box-shadow .12s}
+.cc:hover{border-color:var(--bd2);box-shadow:0 1px 4px rgba(0,0,0,.06)}
+.cc.open{border-color:#3B82F6;box-shadow:0 2px 8px rgba(59,130,246,.12)}
+.cc.fav{border-color:#F59E0B}
+.cc.top-pick{border-left:3px solid #7C3AED}
+.c-row{display:flex;align-items:center;gap:7px;padding:9px 11px;cursor:pointer;user-select:none}
+.c-row:hover{background:#FAFAFA}
+.c-name{flex:1;font-size:12.5px;font-weight:500;color:var(--tp);line-height:1.3;min-width:0}
+.top-star{color:#7C3AED;font-size:10px;margin-left:4px}
+.sbadge{font-size:8.5px;font-weight:700;padding:2px 5px;border-radius:9px;white-space:nowrap;flex-shrink:0;text-transform:uppercase;letter-spacing:.04em}
+.sP{background:#DCFCE7;color:#166534}.sB{background:#FEF3C7;color:#92400E}.sA{background:#EDE9FE;color:#5B21B6}.sC{background:#D1FAE5;color:#065F46}.sN{background:#F3F4F6;color:#374151}
+.mbars{display:flex;gap:5px;align-items:center;flex-shrink:0}
+.mb{display:flex;flex-direction:column;align-items:center;gap:2px}
+.mbl{font-size:6.5px;color:var(--tt);text-transform:uppercase}
+.mbd{display:flex;gap:1.5px}
+.d{width:5px;height:5px;border-radius:1px;background:#E5E7EB}
+.d.f{background:var(--bf)}.d.i{background:var(--bi)}.d.e{background:var(--be)}.d.a{background:var(--ba)}
+.aip{font-size:8.5px;font-weight:600;padding:2px 6px;border-radius:9px;white-space:nowrap;flex-shrink:0}
+.a5{background:#D1FAE5;color:#065F46}.a4{background:#DCFCE7;color:#166534}.a3{background:#FEF3C7;color:#92400E}.a2{background:#FEE2E2;color:#991B1B}.a1{background:#FFE4E6;color:#9F1239}
+.fvb{background:none;border:none;cursor:pointer;font-size:15px;color:#D1D5DB;flex-shrink:0;padding:2px;line-height:1;transition:color .1s}
+.fvb:hover,.fvb.on{color:#F59E0B}
+.xi{font-size:11px;color:var(--tt);flex-shrink:0;width:14px;text-align:center}
+.cd{display:none;padding:11px 13px 13px;background:#F9FAFB;border-top:1px solid var(--bd)}
+.cc.open .cd{display:block}
+.cd-desc{font-size:12.5px;color:var(--ts);line-height:1.65;margin-bottom:10px}
+.cd-grid{display:grid;grid-template-columns:1fr 1fr;gap:7px;margin-bottom:10px}
+.cf{background:#fff;border:1px solid var(--bd);border-radius:7px;padding:8px 10px}
+.cfl{font-size:9px;font-weight:600;color:var(--tt);text-transform:uppercase;letter-spacing:.06em;margin-bottom:3px}
+.cfv{font-size:12px;color:var(--tp);line-height:1.5}
+.ai-box{background:#EEF2FF;border-left:3px solid #4F46E5;border-radius:0 7px 7px 0;padding:8px 10px;margin-bottom:10px}
+.ai-lbl{font-size:9px;font-weight:600;color:#6366F1;text-transform:uppercase;letter-spacing:.06em;margin-bottom:3px}
+.ai-txt{font-size:12px;color:#3730A3;line-height:1.6}
+.note-lbl{font-size:10px;font-weight:600;color:var(--tt);text-transform:uppercase;letter-spacing:.04em;margin-bottom:4px}
+.note-ta{width:100%;padding:7px 9px;border:1px solid var(--bd);border-radius:7px;font-size:12px;font-family:inherit;color:var(--tp);background:#fff;resize:vertical;min-height:52px;margin-bottom:9px}
+.note-ta:focus{outline:none;border-color:#3B82F6}
+.note-ta::placeholder{color:var(--tt)}
+.cd-acts{display:flex;gap:6px;flex-wrap:wrap}
+.btn-sm{font-size:11px;padding:5px 11px;border-radius:6px;border:1px solid var(--bd);background:#fff;color:var(--ts);cursor:pointer;font-family:inherit;transition:all .1s}
+.btn-sm:hover{background:#F3F4F6}
+.btn-fav2{border-color:#FDE68A;color:#92400E;background:#FFFBEB}
+.btn-fav2.on{background:#F59E0B;border-color:#F59E0B;color:#fff}
+.btn-cmp.on{background:#EFF6FF;border-color:#3B82F6;color:#1D4ED8}
+#all-view{display:none;padding:14px;overflow-y:auto;flex:1}
+.all-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px}
+.afc{background:#fff;border:1.5px solid var(--bd);border-radius:10px;padding:13px;cursor:pointer;transition:all .12s}
+.afc:hover{border-color:var(--bd2);box-shadow:0 2px 8px rgba(0,0,0,.07);transform:translateY(-1px)}
+.afc-top{display:flex;align-items:center;gap:8px;margin-bottom:5px}
+.afc-icon{font-size:19px}
+.afc-name{font-size:12.5px;font-weight:600;color:var(--tp)}
+.afc-desc{font-size:11px;color:var(--ts);line-height:1.4;margin-bottom:7px}
+.afc-ft{display:flex;align-items:center;justify-content:space-between}
+.afc-ct{font-size:11px;font-weight:500;color:#fff;padding:2px 8px;border-radius:8px}
+.afc-strip{display:flex;gap:3px}
+.afc-s{width:7px;height:7px;border-radius:50%}
+#fav-view,#cmp-view{display:none;padding:14px;overflow-y:auto;flex:1}
+.vh{display:flex;align-items:center;justify-content:space-between;margin-bottom:13px}
+.vh h2{font-size:14px;font-weight:600;color:var(--tp)}
+.fav-empty,.cmp-empty{text-align:center;padding:40px 20px;color:var(--tt);font-size:13px;line-height:2}
+.fav-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:10px}
+.fav-card{background:#fff;border:1.5px solid #FDE68A;border-radius:10px;padding:12px 13px}
+.fav-card-name{font-size:13px;font-weight:500;color:var(--tp);margin-bottom:3px}
+.fav-card-fam{font-size:10px;color:var(--tt);margin-bottom:7px}
+.fav-card-note{font-size:11px;color:var(--ts);font-style:italic;border-top:1px solid var(--bd);padding-top:5px;margin-top:6px}
+.fav-card-acts{display:flex;gap:6px;margin-top:7px}
+.cmp-hint{font-size:11px;color:var(--tt);background:#FFFBEB;border:1px solid #FDE68A;border-radius:6px;padding:6px 10px;margin-bottom:11px}
+.cmp-table{width:100%;border-collapse:collapse;font-size:12px;background:#fff;border-radius:10px;overflow:hidden;border:1px solid var(--bd)}
+.cmp-table th{background:#F9FAFB;padding:8px 11px;text-align:left;font-weight:600;font-size:11px;color:var(--ts);border-bottom:1px solid var(--bd);text-transform:uppercase;letter-spacing:.04em}
+.cmp-table td{padding:8px 11px;border-bottom:1px solid var(--bd);vertical-align:top;font-size:12px}
+.cmp-table tr:last-child td{border-bottom:none}
+.cmp-table tr:hover td{background:#FAFAFA}
+.cmp-rem{background:none;border:1px solid var(--bd);border-radius:4px;cursor:pointer;color:var(--tt);font-size:11px;padding:2px 6px}
+.cmp-rem:hover{color:#DC2626;border-color:#DC2626}
+.empty{display:flex;flex-direction:column;align-items:center;justify-content:center;height:160px;color:var(--tt);font-size:13px;gap:6px}
+/* ── DECISION UI ─────────────────────────────────────────── */
+.dec-row{display:flex;align-items:center;gap:6px;padding:8px 11px;background:#F8FAFC;border-top:1px solid var(--bd);flex-wrap:wrap}
+.dec-lbl{font-size:10px;font-weight:600;color:var(--tt);text-transform:uppercase;letter-spacing:.04em;white-space:nowrap}
+.dec-btn{font-size:11px;padding:4px 10px;border-radius:6px;border:1.5px solid var(--bd);background:#fff;cursor:pointer;font-family:inherit;transition:all .12s;font-weight:500}
+.dec-btn:hover{transform:translateY(-1px);box-shadow:0 2px 4px rgba(0,0,0,.08)}
+.dec-btn.sl{border-color:#16A34A;color:#15803D;background:#F0FDF4}
+.dec-btn.sl.on{background:#16A34A;color:#fff;border-color:#16A34A}
+.dec-btn.rj{border-color:#DC2626;color:#B91C1C;background:#FEF2F2}
+.dec-btn.rj.on{background:#DC2626;color:#fff;border-color:#DC2626}
+.dec-comment{flex:1;min-width:180px;padding:4px 8px;border:1.5px solid var(--bd);border-radius:6px;font-size:11px;font-family:inherit;color:var(--tp);background:#fff}
+.dec-comment:focus{outline:none;border-color:#3B82F6}
+.dec-comment::placeholder{color:var(--tt)}
+.rank-badge{font-size:11px;font-weight:700;padding:3px 8px;border-radius:8px;background:#7C3AED;color:#fff;white-space:nowrap}
+.rank-input{width:52px;padding:3px 6px;border:1.5px solid #7C3AED;border-radius:6px;font-size:11px;font-family:inherit;text-align:center;color:#7C3AED;font-weight:600}
+.rank-input:focus{outline:none;background:#F5F3FF}
+.cc.sl-card{border-color:#16A34A;border-left:4px solid #16A34A}
+.cc.rj-card{border-color:#DC2626;border-left:4px solid #DC2626;opacity:.75}
+.dec-status-pill{font-size:8.5px;font-weight:700;padding:2px 6px;border-radius:8px;white-space:nowrap;flex-shrink:0;text-transform:uppercase;letter-spacing:.04em}
+.dsp-sl{background:#DCFCE7;color:#166534}
+.dsp-rj{background:#FEE2E2;color:#991B1B}
+/* ── SHORTLIST VIEW ──────────────────────────────────────── */
+#sl-view{display:none;padding:14px;overflow-y:auto;flex:1}
+#rj-view{display:none;padding:14px;overflow-y:auto;flex:1}
+.sl-card-wrap{background:#fff;border:1.5px solid #16A34A;border-radius:10px;padding:12px 14px;margin-bottom:8px;display:flex;gap:12px;align-items:flex-start}
+.sl-rank-col{display:flex;flex-direction:column;align-items:center;gap:4px;flex-shrink:0}
+.sl-rank-num{width:36px;height:36px;border-radius:50%;background:#7C3AED;color:#fff;display:flex;align-items:center;justify-content:center;font-size:16px;font-weight:700}
+.sl-rank-btns{display:flex;flex-direction:column;gap:2px}
+.sl-rank-btn{background:#F3F4F6;border:1px solid var(--bd);border-radius:4px;cursor:pointer;font-size:10px;padding:1px 5px;color:var(--ts);font-family:inherit}
+.sl-rank-btn:hover{background:#E5E7EB}
+.sl-body{flex:1;min-width:0}
+.sl-name{font-size:13px;font-weight:600;color:var(--tp);margin-bottom:3px}
+.sl-fam{font-size:10px;color:var(--tt);margin-bottom:6px}
+.sl-comment{font-size:11px;color:#15803D;background:#F0FDF4;border:1px solid #BBF7D0;border-radius:6px;padding:5px 8px;margin-top:6px;font-style:italic}
+.sl-acts{display:flex;gap:6px;margin-top:8px;flex-wrap:wrap}
+.rj-card-wrap{background:#fff;border:1.5px solid #FCA5A5;border-radius:10px;padding:10px 13px;margin-bottom:7px;display:flex;gap:10px;align-items:flex-start;opacity:.8}
+.rj-body{flex:1;min-width:0}
+.rj-name{font-size:12.5px;font-weight:500;color:var(--tp);margin-bottom:2px}
+.rj-fam{font-size:10px;color:var(--tt);margin-bottom:4px}
+.rj-comment{font-size:11px;color:#B91C1C;font-style:italic}
+/* ── MANASVI HEADER ──────────────────────────────────────── */
+#manasvi-hdr{background:linear-gradient(135deg,#1A1D2E 0%,#2D2060 50%,#1A1D2E 100%);padding:14px 20px;flex-shrink:0;display:flex;align-items:center;justify-content:space-between}
+.mhdr-title{font-size:18px;font-weight:700;color:#F1F5F9;letter-spacing:.01em}
+.mhdr-title span{color:#A78BFA}
+.mhdr-sub{font-size:10.5px;color:#64748B;margin-top:2px}
+.mhdr-stats{display:flex;gap:12px}
+.mhdr-stat{text-align:center}
+.mhdr-sn{font-size:18px;font-weight:700}
+.mhdr-sl-n{color:#4ADE80}
+.mhdr-rj-n{color:#F87171}
+.mhdr-nd-n{color:#94A3B8}
+.mhdr-sl2{font-size:9px;color:#475569}
+@media print{
+  body{display:block;height:auto}
+  #sb,#mobile-hdr-bar,#mobile-tabs,#sb-overlay,#hamburger,#sb-close-btn{display:none!important}
+  #main{height:auto;overflow:visible;display:block}
+  #ctrl,#lgd{display:none}
+  #cl{overflow:visible;height:auto}
+  .cc .cd{display:block!important}
+  .fvb,.xi,.cd-acts,.note-lbl,.dec-row{display:none!important}
+  .note-ta{display:none!important}
+  #all-view,#fav-view,#cmp-view,#sl-view,#rj-view{display:none!important}
+  #manasvi-hdr{background:#1A1D2E!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}
+/* ── MOBILE OVERLAY & DRAWER ─────────────────────────────────────────────── */
+#sb-overlay{display:none;position:fixed;inset:0;background:rgba(0,0,0,.55);z-index:900;backdrop-filter:blur(2px)}
+#sb-overlay.show{display:block}
+#sb-close-btn{display:none;position:absolute;top:12px;right:12px;background:rgba(255,255,255,.1);border:none;color:#CBD5E1;font-size:20px;cursor:pointer;border-radius:6px;width:32px;height:32px;align-items:center;justify-content:center;line-height:1;z-index:10}
+#hamburger{display:none;background:rgba(255,255,255,.12);border:none;color:#F1F5F9;font-size:19px;cursor:pointer;border-radius:7px;padding:5px 9px;line-height:1;align-items:center;font-family:inherit;flex-shrink:0}
+/* ── MOBILE BOTTOM TABS ──────────────────────────────────────────────────── */
+#mobile-tabs{display:none;position:fixed;bottom:0;left:0;right:0;z-index:500;background:#1A1D2E;border-top:1px solid rgba(255,255,255,.1);flex-direction:row;padding-bottom:env(safe-area-inset-bottom,0px)}
+.mt-btn{flex:1;display:flex;flex-direction:column;align-items:center;gap:2px;background:none;border:none;cursor:pointer;padding:7px 2px;font-family:inherit;color:#64748B;font-size:9px;font-weight:500;transition:color .15s;-webkit-tap-highlight-color:transparent}
+.mt-btn.act,.mt-btn:active{color:#A78BFA}
+.mt-ico{font-size:19px;line-height:1}
+/* ── TABLET ──────────────────────────────────────────────────────────────── */
+@media (max-width:900px){
+  #sb{width:230px;min-width:230px}
+  .all-grid{grid-template-columns:repeat(auto-fill,minmax(195px,1fr))}
+  .fav-grid,.cd-grid{grid-template-columns:1fr}
+}
+/* ── MOBILE ──────────────────────────────────────────────────────────────── */
+@media (max-width:767px){
+  body{display:block;height:100vh;overflow:hidden;position:relative}
+  #sb{position:fixed;left:0;top:0;height:100vh;z-index:950;width:280px!important;min-width:280px!important;transform:translateX(-100%);transition:transform .28s cubic-bezier(.4,0,.2,1);box-shadow:6px 0 24px rgba(0,0,0,.45)}
+  #sb.open{transform:translateX(0)}
+  #sb-close-btn{display:flex}
+  #hamburger{display:flex}
+  #main{width:100%;height:100vh;overflow:hidden;display:flex;flex-direction:column}
+  /* header */
+  #manasvi-hdr{padding:9px 12px;gap:6px;flex-wrap:nowrap}
+  .mhdr-title{font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .mhdr-stats{gap:8px;flex-shrink:0}
+  .mhdr-sn{font-size:14px}
+  .mhdr-sl2{font-size:8px}
+  /* controls */
+  #ctrl{padding:6px 10px}
+  .sr{margin-bottom:5px}
+  #srch{font-size:13px;padding:7px 10px}
+  .scount{font-size:10px}
+  .fr{gap:4px}
+  .flbl{display:none}
+  .chips{flex-wrap:nowrap;overflow-x:auto;gap:3px;padding-bottom:1px;scrollbar-width:none}
+  .chips::-webkit-scrollbar{display:none}
+  .chip{font-size:10px;padding:3px 8px;white-space:nowrap;flex-shrink:0}
+  /* family header */
+  #fh{padding:7px 12px;gap:8px}
+  .fh-icon{font-size:18px}
+  .fh-name{font-size:12px}
+  .fh-desc{font-size:10px;display:none}
+  .fh-ct{font-size:10px;padding:2px 7px}
+  /* legend hidden mobile */
+  #lgd{display:none!important}
+  /* lists */
+  #cl{padding:7px 8px 76px;flex:1;overflow-y:auto}
+  #all-view,#fav-view,#cmp-view,#sl-view,#rj-view{padding:8px 8px 76px}
+  /* cards */
+  .cc{border-radius:8px;margin-bottom:5px}
+  .c-row{padding:8px 9px;gap:5px;flex-wrap:wrap;align-items:center}
+  .c-name{font-size:11.5px;flex-basis:100%;order:-2;margin-bottom:1px}
+  .dec-status-pill{order:-1;font-size:8px;padding:1px 5px}
+  .sbadge{font-size:8px;order:1}
+  .mbars{order:2;gap:4px}
+  .d{width:4px;height:4px}
+  .mb{gap:1px}.mbl{font-size:5.5px}
+  .aip{order:3;font-size:8px;padding:1px 5px}
+  .fvb{order:4;font-size:16px}
+  .xi{order:5}
+  /* decision row */
+  .dec-row{flex-direction:column;align-items:stretch;gap:5px;padding:7px 9px}
+  .dec-comment{width:100%;min-width:unset;font-size:12px;padding:5px 8px}
+  .rank-badge{align-self:flex-start}
+  .dec-btn{font-size:11px;padding:5px 11px}
+  /* card details */
+  .cd{padding:10px}
+  .cd-desc{font-size:12px}
+  .cd-grid{grid-template-columns:1fr;gap:6px}
+  .cf{padding:7px 9px}.cfl{font-size:8.5px}.cfv{font-size:11.5px}
+  .ai-box{padding:8px 10px}.ai-txt{font-size:11.5px}
+  .note-ta{font-size:12px;min-height:48px}
+  .cd-acts{gap:5px}
+  .btn-sm{font-size:11px;padding:5px 10px}
+  /* family overview grid */
+  .all-grid{grid-template-columns:repeat(2,1fr);gap:8px}
+  .afc{padding:10px}.afc-icon{font-size:17px}.afc-name{font-size:11.5px}.afc-desc{font-size:10px;margin-bottom:5px}
+  /* favourites */
+  .fav-grid{grid-template-columns:1fr}
+  .fav-card{padding:11px 12px}
+  /* shortlist */
+  .sl-card-wrap{flex-direction:row;gap:10px;padding:10px 11px}
+  .sl-rank-col{align-items:center}
+  .sl-rank-num{width:30px;height:30px;font-size:14px;flex-shrink:0}
+  .sl-rank-btns{flex-direction:column}
+  .sl-name{font-size:12px}.sl-fam{font-size:10px}
+  .sl-acts{flex-wrap:wrap;gap:5px}
+  /* comparison scroll */
+  #cmp-content{overflow-x:auto}
+  .cmp-table{font-size:11px;min-width:420px}
+  .cmp-table th,.cmp-table td{padding:6px 8px}
+  /* view headers */
+  .vh{margin-bottom:10px}
+  .vh h2{font-size:13px}
+  .vh .btn-sm{font-size:10.5px;padding:4px 9px}
+  .cmp-hint{font-size:10.5px}
+  /* bottom tabs */
+  #mobile-tabs{display:flex}
+}
+@media (max-width:400px){
+  .mhdr-title{font-size:12px}
+  .mhdr-stats{display:none}
+  .all-grid{grid-template-columns:1fr 1fr}
+  #srch{font-size:12px}
+}
+</style>
+</head>
+<body>
+<div id="sb-overlay" onclick="closeSidebar()"></div>
+<div id="sb">
+  <button id="sb-close-btn" onclick="closeSidebar()">&#10005;</button>
+  <div class="sb-hd">
+    <div class="sb-title">Career Guide 2025-26</div>
+    <div class="sb-sub">Class 9 · Thirthahalli, Karnataka<br>Art · Bharatanatyam · Veena · Strong academics</div>
+    <div class="sb-stats">
+      <div class="sb-stat"><div class="sb-n" id="total-ct">337</div><div class="sb-l">careers</div></div>
+      <div class="sb-stat"><div class="sb-n">28</div><div class="sb-l">families</div></div>
+      <div class="sb-stat"><div class="sb-n" id="fav-ct-sb">0</div><div class="sb-l">starred</div></div>
+    </div>
+  </div>
+  <div class="fam-nav" id="fam-nav">
+    <div class="fn-item active" data-id="__all" style="border-bottom:1px solid rgba(255,255,255,.07);padding-bottom:10px;margin-bottom:4px">
+      <div class="fn-dot" style="background:#94A3B8"></div>
+      <div class="fn-name" style="font-weight:600;color:#F1F5F9">All families overview</div>
+    </div>
+  </div>
+  <div class="sb-ft">
+    <div class="sb-fav-ct">Starred: <span id="fav-count-ft">0</span> &nbsp;|&nbsp; &#10003;<span id="sb-sl-ct">0</span> shortlisted</div>
+    <button class="btn-sb" style="background:rgba(22,163,74,.15);border-color:rgba(22,163,74,.4);color:#4ADE80" onclick="showView('sl')">&#10003; View shortlist &amp; ranking</button>
+    <button class="btn-sb" style="background:rgba(220,38,38,.1);border-color:rgba(220,38,38,.3);color:#FCA5A5" onclick="showView('rj')">&#10007; View rejected <span id="sb-rj-ct">0</span></button>
+    <button class="btn-sb warn" onclick="showView('fav')">&#9733; View starred</button>
+    <button class="btn-sb" onclick="showView('cmp')">&#9878; Compare selected</button>
+    <button class="btn-sb prim" onclick="window.print()">&#128424; Print / Save PDF</button>
+    <button class="btn-sb" onclick="masterReset()" style="background:rgba(239,68,68,.12);border-color:rgba(239,68,68,.35);color:#FCA5A5;margin-top:4px">&#128465; Reset all my choices</button>
+  </div>
+</div>
+<div id="main">
+  <div id="manasvi-hdr">
+    <button id="hamburger" onclick="openSidebar()" aria-label="Open menu">&#9776;</button>
+    <div style="flex:1;min-width:0">
+      <div class="mhdr-title">Career Options for <span>Manasvi</span></div>
+      <div class="mhdr-sub">Class 9 &middot; Thirthahalli, Karnataka &middot; Art &middot; Bharatanatyam &middot; Veena &middot; Strong academics</div>
+    </div>
+    <div class="mhdr-stats">
+      <div class="mhdr-stat"><div class="mhdr-sn mhdr-sl-n" id="hdr-sl-ct">0</div><div class="mhdr-sl2">Shortlisted</div></div>
+      <div class="mhdr-stat"><div class="mhdr-sn mhdr-rj-n" id="hdr-rj-ct">0</div><div class="mhdr-sl2">Rejected</div></div>
+      <div class="mhdr-stat"><div class="mhdr-sn mhdr-nd-n" id="hdr-nd-ct">337</div><div class="mhdr-sl2">Undecided</div></div>
+    </div>
+  </div>
+  <div id="ctrl">
+    <div class="sr">
+      <input id="srch" type="text" placeholder="Search any career, field, skill, stream, entrance exam..." oninput="onSearch()">
+      <span class="scount" id="scount"></span>
+    </div>
+    <div class="fr">
+      <div class="fg"><span class="flbl">Stream:</span>
+        <div class="chips" id="stream-chips">
+          <button class="chip on" data-v="all">All</button>
+          <button class="chip" data-v="PCM">PCM</button>
+          <button class="chip" data-v="PCB">PCB</button>
+          <button class="chip" data-v="Arts">Arts</button>
+          <button class="chip" data-v="Com">Commerce</button>
+          <button class="chip" data-v="Any">Any stream</button>
+        </div>
+      </div>
+      <div class="fg"><span class="flbl">AI safety:</span>
+        <div class="chips" id="ai-chips">
+          <button class="chip on" data-v="all">All</button>
+          <button class="chip" data-v="5">Safe (5)</button>
+          <button class="chip" data-v="4">Low risk (4)</button>
+          <button class="chip" data-v="3">Transforms (3)</button>
+          <button class="chip" data-v="12">High risk</button>
+        </div>
+      </div>
+      <div class="fg"><span class="flbl">Show:</span>
+        <div class="chips">
+          <button class="chip" onclick="filterTop()">&#9733; Top picks for her</button>
+          <button class="chip" onclick="clearFilters()">&#10006; Clear</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div id="fh">
+    <div class="fh-icon" id="fh-icon">&#128506;</div>
+    <div class="fh-info"><div class="fh-name" id="fh-name">All 28 career families</div><div class="fh-desc" id="fh-desc">Click any family card to explore all careers within it</div></div>
+    <div class="fh-ct" id="fh-ct">337 careers</div>
+  </div>
+  <div id="lgd">
+    <div class="lg"><div class="lgd" style="background:var(--bf)"></div>F = Feasibility</div>
+    <div class="lg"><div class="lgd" style="background:var(--bi)"></div>I = Interest fit</div>
+    <div class="lg"><div class="lgd" style="background:var(--be)"></div>E = Earning power</div>
+    <div class="lg"><div class="lgd" style="background:var(--ba)"></div>AI = AI safety (6-8 yrs)</div>
+    <div class="lg" style="color:var(--tt)">5 filled dots = best score</div>
+  </div>
+  <div id="all-view"><div class="all-grid" id="all-grid"></div></div>
+  <div id="cl"></div>
+  <div id="fav-view">
+    <div class="vh"><h2>&#9733; Starred careers</h2><button class="btn-sm" onclick="showView('all')">&#8592; Back</button></div>
+    <div id="fav-content"></div>
+  </div>
+  <div id="cmp-view">
+    <div class="vh"><h2>&#9878; Career comparison</h2><button class="btn-sm" onclick="showView('all')">&#8592; Back</button></div>
+    <div class="cmp-hint">Open any career card and click "Add to compare". Up to 6 careers side-by-side.</div>
+    <div id="cmp-content"></div>
+  </div>
+  <div id="sl-view">
+    <div class="vh">
+      <h2>&#10003; Shortlisted — Priority Ranking</h2>
+      <div style="display:flex;gap:6px">
+        <button class="btn-sm" onclick="exportDecisions()">&#128229; Export summary</button>
+        <button class="btn-sm" onclick="showView('all')">&#8592; Back</button>
+      </div>
+    </div>
+    <div id="sl-content"></div>
+  </div>
+  <div id="rj-view">
+    <div class="vh"><h2>&#10007; Rejected careers</h2><button class="btn-sm" onclick="showView('all')">&#8592; Back</button></div>
+    <div id="rj-content"></div>
+  </div>
+</div>
+<!-- Mobile bottom tab bar -->
+<div id="mobile-tabs">
+  <button class="mt-btn" id="mt-all" onclick="mobileTo('all')"><span class="mt-ico">&#127968;</span>All</button>
+  <button class="mt-btn" id="mt-top" onclick="mobileTo('top')"><span class="mt-ico">&#9733;</span>Top picks</button>
+  <button class="mt-btn" id="mt-sl" onclick="mobileTo('sl')"><span class="mt-ico">&#10003;</span>Shortlist</button>
+  <button class="mt-btn" id="mt-rj" onclick="mobileTo('rj')"><span class="mt-ico">&#10007;</span>Rejected</button>
+  <button class="mt-btn" id="mt-menu" onclick="openSidebar()"><span class="mt-ico">&#9776;</span>Menu</button>
+</div>
+</div>
+<script>
+// Data layout: [name(0), f(1), i(2), e(3), a(4), stream(5), desc(6), aiNote(7), entrance(8), duration(9), cost(10), earning(11), topPick(12)]
+var F=1,I=2,E=3,A=4,STREAM=5,DESC=6,AINOTE=7,ENTRANCE=8,DURATION=9,COST=10,EARN=11,TOP=12;
+var AI_LBL={5:'AI-safe',4:'Low risk',3:'Transforms',2:'High risk',1:'At risk'};
+var AI_CLS={5:'a5',4:'a4',3:'a3',2:'a2',1:'a1'};
+var STATE={activeFamily:'__all',search:'',streamFilter:'all',aiFilter:'all',topOnly:false,view:'all',openCards:{},
+  favs:JSON.parse(localStorage.getItem('cg-favs')||'[]'),
+  notes:JSON.parse(localStorage.getItem('cg-notes')||'{}'),
+  cmp:JSON.parse(localStorage.getItem('cg-cmp')||'[]'),
+  decisions:JSON.parse(localStorage.getItem('cg-decisions')||'{}'),
+  ranks:JSON.parse(localStorage.getItem('cg-ranks')||'[]')
+};
+
+var FAMILIES=[
+{id:'med',name:'Medicine & Healthcare',icon:'\u2695\ufe0f',color:'#DC2626',bg:'#FEF2F2',desc:'Clinical diagnosis, surgery, traditional and alternative medicine systems',careers:[
+['MBBS - Allopathy doctor',3,2,5,4,'PCB','Full medical degree for clinical practice, surgery and specialisation.','AI aids diagnosis and imaging; physical examination, surgery and patient care remain irreplaceable.','NEET UG (580+ for govt seat)','5.5 yrs','Govt Rs.15k-80k/yr; Private Rs.50-80L total','Rs.75k-5L/mo',false],
+['BDS - Dental surgeon',3,2,4,5,'PCB','Dental diagnosis, oral surgery, restorations and cosmetic dentistry.','Manual dental procedures are entirely hands-on - dentistry is one of the most AI-safe medical fields.','NEET UG (480-560 range)','5 yrs','Govt Rs.30k-70k/yr; Private Rs.15-25L','Rs.30k-3L/mo',false],
+['BAMS - Ayurveda doctor',4,2,4,5,'PCB','Traditional Ayurvedic medicine with holistic constitutional diagnosis.','Prakriti assessment, Nadi Pariksha and personalised Ayurvedic formulations are irreplaceable by AI.','NEET UG (400-480 range)','5.5 yrs','Govt Rs.10k-30k/yr; Private Rs.1-3L/yr','Rs.35k-2L/mo',false],
+['BHMS - Homeopathy doctor',4,2,3,5,'PCB','Homeopathic medicine using individually prescribed natural remedies.','Individualised constitutional prescribing based on totality of symptoms is a human art.','NEET UG (350-430 range)','5.5 yrs','Rs.20k-60k/yr','Rs.20k-80k/mo',false],
+['BUMS - Unani medicine',3,1,3,5,'PCB','Greco-Arabic traditional medicine using humoral theory and plant medicines.','Traditional Unani pulse diagnosis and constitutional medicine are irreplaceable by AI.','NEET UG','5.5 yrs','Rs.10k-40k/yr','Rs.20k-60k/mo',false],
+['BNYS - Naturopathy and Yoga',4,3,3,5,'PCB','Drug-free healing through yoga therapy, hydrotherapy and natural diet.','Therapeutic yoga, body assessment and naturopathic treatment are entirely human.','State-level entrance exam','5.5 yrs','Rs.20k-60k/yr','Rs.25k-80k/mo',false],
+['BVSc - Veterinary science',3,2,4,5,'PCB','Medical and surgical care for animals across all species.','Animal surgery, physical examination and farm disease management cannot be automated.','NEET (some states) / state vet entrance','5 yrs','Rs.30k-80k/yr','Rs.40k-2L/mo',false],
+['B.Pharm - Pharmacy',4,2,4,3,'PCB','Pharmaceutical science, drug compounding, clinical pharmacology and dispensing.','Drug discovery AI entering R&D; clinical dispensing and patient counselling are safer.','State pharmacy entrance / GPAT for PG','4 yrs','Rs.40k-80k/yr','Rs.25k-80k/mo',false],
+['Pharm.D - Clinical Pharmacy',3,2,4,4,'PCB','Clinical pharmacy practice embedded within hospital teams and inpatient care.','Bedside pharmacist role involves patient interaction too relational for AI.','State entrance exam','6 yrs','Rs.60k-1L/yr','Rs.35k-1L/mo',false]
+]},
+{id:'allh',name:'Allied Health & Paramedical',icon:'\ud83c\udfe5',color:'#E04444',bg:'#FFF1F1',desc:'Nursing, rehabilitation, therapy, diagnostics and paramedical sciences',careers:[
+['BSc Nursing',5,2,5,5,'PCB','Bedside patient care, clinical monitoring, medication administration and nursing practice.','Physical bedside care, empathy and real-time clinical judgment are entirely irreplaceable - nursing is the most AI-safe career in existence.','State nursing entrance (far less competitive than NEET)','4 yrs','Govt Rs.5k-20k/yr - most affordable science path','India Rs.35k-60k/mo; UK/Australia Rs.3-8L/mo equivalent',true],
+['BPT - Physiotherapy',4,3,4,5,'PCB','Physical rehabilitation through therapeutic exercise, manual therapy and electrotherapy.','Hands-on manual therapy, motivational coaching and physical correction are irreplaceable.','State-level entrance exam','4.5 yrs','Rs.40k-1L/yr','Rs.25k-1L/mo',false],
+['BOT - Occupational Therapy',4,3,3,5,'PCB','Helping patients regain daily functional independence after injury or illness.','Adaptive functional retraining and home modification require human creativity and empathy.','State entrance exam','4.5 yrs','Rs.40k-80k/yr','Rs.20k-60k/mo',false],
+['BASLP - Audiology and Speech Therapy',4,3,3,5,'PCB','Diagnosing and treating hearing loss, communication and swallowing disorders.','The therapeutic bond with speech patients and voice training are irreplaceable.','State entrance exam','4 yrs','Rs.40k-80k/yr','Rs.20k-60k/mo',false],
+['BMLT - Medical Lab Technology',4,2,3,3,'PCB','Laboratory testing of blood, tissue, urine and other biological samples.','AI automating routine test interpretation - specialists in complex pathology testing are safer.','NEET or state entrance','3 yrs','Rs.20k-50k/yr','Rs.15k-40k/mo',false],
+['B.Optom - Optometry',4,2,3,4,'PCB','Comprehensive eye examination, vision correction and contact lens prescription.','Precise refraction and ocular disease screening remain human clinical skills.','State entrance','4 yrs','Rs.30k-60k/yr','Rs.20k-60k/mo',false],
+['BSc Dietetics and Nutrition',4,3,3,4,'Any','Clinical nutrition assessment and therapeutic diet planning for patients.','Individualised nutrition counselling involving lifestyle, culture and psychology is irreplaceable.','State entrance','3 yrs','Rs.20k-40k/yr','Rs.20k-60k/mo',false],
+['Emergency Medical Technician',5,2,3,5,'Any','Pre-hospital emergency care, trauma stabilization and ambulance services.','Crisis care under pressure with split-second judgment is irreplaceable.','Short diploma / certificate program','1-2 yrs','Rs.15k-30k total','Rs.15k-40k/mo',false],
+['Prosthetics and Orthotics',3,2,3,5,'PCB','Designing, fabricating and fitting artificial limbs and orthopedic support devices.','Custom physical fabrication, body measurement and fitting are entirely irreplaceable.','State entrance + RCI registration','4 yrs','Rs.40k-80k/yr','Rs.20k-60k/mo',false],
+['Healthcare Management - MHA',4,2,4,3,'Any','Managing hospitals, clinics and health system operations and strategy.','Administrative routine is partly automated; strategic health leadership stays human.','MBA / MHA entrance exam','2-3 yrs PG','Rs.60k-2L/yr','Rs.40k-1.5L/mo',false],
+['Genetic Counselling',3,3,4,4,'PCB','Advising patients on hereditary disease risks and interpreting genomic test results.','Human communication of complex genetic risk, grief and uncertainty is essential.','BSc Genetics + MSc + specialisation','5-6 yrs total','Rs.40k-1L/yr','Rs.40k-1L/mo',false],
+['Medical Coding and Billing',5,1,3,2,'Any','Translating clinical records into standardised codes for billing.','AI is actively automating this work - high displacement risk by 2028-30.','CPC / CCS certificate (6 months)','3-6 months','Rs.5k-15k course','Rs.15k-35k/mo',false],
+['BRIT - Radiology and Imaging Technology',4,2,3,3,'Any','Operating CT, MRI, X-ray and other diagnostic imaging equipment.','AI reads radiology images now - radiographers must master AI tools as co-pilots.','State entrance','3 yrs','Rs.20k-50k/yr','Rs.15k-40k/mo',false]
+]},
+{id:'engg',name:'Engineering - Traditional Branches',icon:'\u2699\ufe0f',color:'#2563EB',bg:'#EFF6FF',desc:'Core engineering disciplines via JEE and KCET - the mainstream science-engineering path',careers:[
+['B.Tech Computer Science',3,2,5,3,'PCM','Software design, development, algorithms and systems architecture.','Routine coding being automated rapidly - specialise in AI, cloud architecture or systems design.','JEE Mains / KCET','4 yrs','NIT Rs.1-1.5L/yr; KCET Rs.30k-80k/yr','Rs.6-60 LPA',false],
+['B.Tech Electronics and Communication',3,2,4,4,'PCM','Electronic circuits, communication networks, signal processing and VLSI design.','Hardware design, embedded systems and physical electronic engineering are AI-safe domains.','JEE / KCET','4 yrs','Rs.1-1.5L/yr','Rs.5-20 LPA',false],
+['B.Tech Electrical Engineering',3,2,4,4,'PCM','Power systems, electrical machines, energy grids and high-voltage engineering.','Physical electrical infrastructure is built, maintained and managed by human engineers.','JEE / KCET','4 yrs','Rs.1-1.5L/yr','Rs.4-15 LPA',false],
+['B.Tech Mechanical Engineering',3,2,4,3,'PCM','Mechanical systems, thermodynamics, manufacturing and machine design.','Design automation growing; innovation, quality judgment and leadership remain human.','JEE / KCET','4 yrs','Rs.1-1.5L/yr','Rs.4-15 LPA',false],
+['B.Tech Civil Engineering',4,2,4,4,'PCM','Infrastructure design - bridges, roads, dams, buildings and urban systems.','On-site construction management, geotechnical assessment and project leadership are irreplaceable.','JEE / KCET','4 yrs','Rs.50k-1.5L/yr','Rs.4-15 LPA',false],
+['B.Tech Chemical Engineering',2,1,4,4,'PCM','Industrial chemical processes, reactor design and petrochemical plant engineering.','Chemical process optimisation is AI-aided but physical plant management remains human.','JEE / KCET','4 yrs','Rs.1-1.5L/yr','Rs.5-18 LPA',false],
+['B.Tech Aerospace Engineering',2,2,5,5,'PCM','Aircraft, spacecraft, propulsion systems and aviation technology design.','ISRO, HAL and DRDO are national security domains - fully AI-safe government employment.','JEE / IIST entrance exam','4 yrs','Rs.1-2L/yr','Rs.6-25 LPA',false],
+['B.Tech Biomedical Engineering',3,2,4,4,'PCM','Medical device design, imaging systems and healthcare technology engineering.','Device innovation, clinical validation and regulatory approval require human expertise.','JEE / KCET','4 yrs','Rs.80k-1.5L/yr','Rs.4-15 LPA',false],
+['B.Tech Environmental Engineering',3,2,3,4,'PCM','Environmental impact assessment, pollution control and waste management systems.','Field assessment, environmental litigation support and regulatory compliance are human.','JEE / KCET','4 yrs','Rs.60k-1.2L/yr','Rs.4-12 LPA',false],
+['B.Tech Automobile Engineering',3,2,4,3,'PCM','Vehicle design, EV systems, powertrain engineering and manufacturing.','EV transition reshaping the field; design innovation and safety engineering stay human.','JEE / KCET','4 yrs','Rs.80k-1.5L/yr','Rs.4-15 LPA',false],
+['B.Tech Marine Engineering',2,2,4,4,'PCM','Ship machinery, propulsion systems and offshore structure engineering.','At-sea mechanical engineering cannot be automated - physical offshore presence required.','JEE / IMU CET','4 yrs','Rs.1-2L/yr','Rs.5-20 LPA',false],
+['B.Tech Food Technology',4,2,3,3,'PCM','Food processing, preservation, safety testing and product formulation.','Physical sensory testing and formulation creativity remain human; routine processing automated.','JEE / IICPT / KCET','4 yrs','Rs.50k-1L/yr','Rs.3-10 LPA',false],
+['B.Tech Agricultural Engineering',3,2,3,4,'PCM','Agricultural mechanisation, irrigation design and precision farming systems.','Field-level farm engineering and irrigation design are physically irreplaceable.','JEE / state ag university entrance','4 yrs','Rs.40k-80k/yr','Rs.3-10 LPA',false],
+['B.Tech Mining Engineering',2,1,3,4,'PCM','Mining operations, mineral extraction and underground resource management.','Underground mining judgment and physical site management are irreplaceable.','JEE / ISM Dhanbad','4 yrs','Rs.80k-1.5L/yr','Rs.4-15 LPA',false],
+['Diploma Polytechnic Engineering',5,2,3,3,'PCM','3-year technical diploma in engineering - mechanical, civil, electrical, ECE.','Technical skills still needed; workers adapting to AI-assisted tools will stay relevant.','State polytechnic entrance exam','3 yrs','Govt Rs.5k-15k/yr','Rs.15k-40k/mo',false]
+]},
+{id:'emrg',name:'Engineering - Emerging Specialisations',icon:'\ud83d\ude80',color:'#7C3AED',bg:'#F5F3FF',desc:'AI, robotics, cybersecurity, green energy, space technology and frontier engineering',careers:[
+['B.Tech AI and Machine Learning',3,3,5,4,'PCM','Building intelligent systems, training ML models and deploying AI for industry.','Engineers who build AI direct the technology - they are on the creating side, not displaced.','JEE / KCET','4 yrs','Rs.1-2L/yr','Rs.8-50 LPA',false],
+['B.Tech Robotics Engineering',2,3,5,4,'PCM','Designing, programming and deploying autonomous robotic systems.','Robotics engineers design the automation - they program, test and lead it.','JEE / specialised colleges','4 yrs','Rs.1-2L/yr','Rs.8-30 LPA',false],
+['B.Tech Cybersecurity',3,3,5,4,'PCM','Protecting digital infrastructure, networks and systems from cyber threats.','AI expands attack vectors - human defenders become more critical, not less.','JEE / KCET','4 yrs','Rs.80k-1.5L/yr','Rs.6-25 LPA',false],
+['B.Tech IoT Engineering',3,3,5,4,'PCM','Connecting physical devices to networks, cloud and smart systems at scale.','Physical device integration and hardware-software bridging require human engineering.','JEE / KCET','4 yrs','Rs.80k-1.5L/yr','Rs.6-20 LPA',false],
+['B.Tech Renewable Energy Engineering',3,3,5,4,'PCM','Solar, wind, hydrogen and clean energy systems design and management.','Green infrastructure buildout is a 20-year boom - strong demand guaranteed.','JEE / KCET / UPES','4 yrs','Rs.80k-1.5L/yr','Rs.5-18 LPA',false],
+['B.Tech Mechatronics',3,3,4,4,'PCM','Integration of mechanical, electronics and computing systems for automation.','Multi-domain system integration remains a specialised human engineering expertise.','JEE / KCET','4 yrs','Rs.80k-1.5L/yr','Rs.5-18 LPA',false],
+['B.Tech Petroleum Engineering',2,1,5,4,'PCM','Oil and gas exploration, extraction, drilling and refinery process engineering.','Offshore field operations require physical human presence - not automatable.','JEE / UPES / PDPU','4 yrs','Rs.1-2L/yr','Rs.8-40 LPA',false],
+['B.Tech Nuclear Engineering',1,2,5,5,'PCM','Nuclear reactor design, safety systems and atomic energy production.','Government-controlled high-security national domain - fully AI-safe role.','JEE / BARC recruitment','4 yrs','Rs.1-2L/yr','Rs.8-30 LPA',false],
+['B.Tech Data Engineering',3,3,5,4,'PCM','Building robust data pipelines, warehouses and infrastructure for analytics at scale.','Data engineers build the systems AI depends on - safe and in very high demand.','JEE / KCET','4 yrs','Rs.1-1.5L/yr','Rs.8-40 LPA',false],
+['B.Tech Bioinformatics',2,3,4,4,'PCM','Computational analysis of biological sequences, genomes and molecular data.','Biological interpretation, model validation and hypothesis formation require human expertise.','JEE / JNU / state entrance','4 yrs','Rs.80k-1.5L/yr','Rs.5-18 LPA',false]
+]},
+{id:'csit',name:'Computer Science and IT',icon:'\ud83d\udcbb',color:'#0891B2',bg:'#ECFEFF',desc:'Software, data science, cloud computing, games, AR/VR and digital technology careers',careers:[
+['BCA - Computer Applications',4,2,4,3,'Any','3-year undergraduate degree covering programming, databases and web development.','Routine programming automated - pivot toward AI tools, data or cloud specialisations.','State / private entrance or merit','3 yrs','Rs.20k-60k/yr','Rs.3-12 LPA',false],
+['BSc Computer Science',4,2,4,3,'PCM','Computer science theory, data structures, algorithms and software engineering.','Adapt toward AI/ML, data science or cloud - same advice as BCA.','State / private entrance','3 yrs','Rs.15k-50k/yr','Rs.3-12 LPA',false],
+['Data Science',3,3,5,4,'PCM','Extracting business insights from large datasets using statistics and machine learning.','Domain expertise + statistical thinking + business sense = very safe from displacement.','Specialised PG / integrated programs','3-5 yrs','Rs.1-3L/yr','Rs.8-40 LPA',false],
+['Full Stack Web Development',3,2,5,3,'Any','Building complete front-end and back-end web applications end-to-end.','AI generating basic code rapidly - focus on complex architecture, systems design and UX.','Bootcamp (6 months) or degree (4 yrs)','6 months to 4 yrs','Rs.10k-1.5L','Rs.5-25 LPA',false],
+['Mobile App Development',3,3,5,3,'Any','iOS and Android application development, UI engineering and app architecture.','App logic and UX design remain human; routine boilerplate code is at risk.','Bootcamp / degree','6 months to 4 yrs','Rs.10k-1.5L','Rs.5-25 LPA',false],
+['Cloud Computing and DevOps',3,2,5,3,'PCM','Designing, deploying and managing scalable cloud infrastructure and CI/CD pipelines.','Cloud architects managing AI infrastructure are in very high demand globally.','AWS / Azure / GCP certification + degree','2-4 yrs','Rs.20k-2L/yr','Rs.6-30 LPA',false],
+['Blockchain Development',3,3,5,4,'Any','Building distributed ledger systems, DeFi protocols and smart contracts.','Cryptographic and decentralised systems are highly specialised human work.','Degree / bootcamp','2-4 yrs','Rs.1-2L/yr','Rs.8-30 LPA',false],
+['Game Development',3,4,4,3,'Any','Programming, design and full production of video games across platforms.','AI assists asset generation; creative game design, narrative and mechanics stay human.','Degree / bootcamp','3-4 yrs','Rs.50k-2L/yr','Rs.4-20 LPA',false],
+['AR and VR Development',3,4,5,4,'PCM','Augmented and virtual reality experience design and immersive application development.','Spatial computing and immersive design are emerging premium skills with strong demand.','Degree / specialisation','3-4 yrs','Rs.80k-2L/yr','Rs.6-30 LPA',false],
+['Cybersecurity Analyst',3,3,5,4,'PCM','Protecting organisational systems, networks and data from cyber attacks.','AI increases attack complexity - skilled human defenders are irreplaceable guardians.','BTech / CEH / CISSP certification','3-5 yrs','Rs.60k-1.5L/yr','Rs.6-30 LPA',false],
+['Network Engineering',4,2,4,3,'PCM','Managing routers, switches, firewalls and enterprise network infrastructure.','Physical network installation and troubleshooting still require human engineers.','CCNA / degree','2-4 yrs','Rs.30k-80k/yr','Rs.4-15 LPA',false],
+['IT Project Management',3,2,4,3,'Any','Leading technology project delivery, timelines, budgets and cross-functional teams.','Stakeholder management, conflict resolution and leadership judgment are irreplaceable.','PMP certification + experience','5+ yrs career build','Rs.50k-1.5L/yr','Rs.8-25 LPA',false],
+['QA and Software Testing',4,1,3,2,'Any','Software quality assurance, test case design and testing automation.','AI aggressively automating test generation - one of the highest AI-displacement risks in tech.','State / private / ISTQB cert','3 yrs / 6 mo cert','Rs.30k-80k/yr','Rs.3-12 LPA',false],
+['Database Administration',3,1,4,2,'PCM','Managing, optimising and securing organisational relational and cloud databases.','AI-managed databases growing rapidly - basic DBA roles face automation pressure.','Degree / OCA / OCP cert','3-4 yrs','Rs.30k-80k/yr','Rs.4-15 LPA',false],
+['UX Research',3,4,5,4,'Any','Human behaviour research, usability testing and user insights to improve digital products.','Understanding human psychology and qualitative research cannot be fully automated.','Design / psychology degree + UXR cert','3-5 yrs total','Rs.1-2L/yr','Rs.6-25 LPA',true]
+]},
+{id:'arch',name:'Architecture and Built Environment',icon:'\ud83c\udfd7\ufe0f',color:'#D97706',bg:'#FFFBEB',desc:'Architecture, urban planning, interior design, construction management and real estate',careers:[
+['B.Arch - Architecture',4,3,4,4,'PCM','Building design integrating aesthetics, structure, function and environmental context.','AI generates visualisations rapidly; creative direction, client work and site management are human.','NATA + JEE Paper 2','5 yrs','Govt SPA / NIT Rs.50k-1.5L/yr','Rs.4-30 LPA',false],
+['Urban and Town Planning',3,2,4,4,'PCM','Designing master plans for cities, zoning, transport and public spaces at scale.','Policy formulation, community engagement and site planning involve irreplaceable human judgment.','GATE / state PG entrance','5+2 yrs (B.Arch + MPlan)','Rs.80k-2L/yr','Rs.5-18 LPA',false],
+['Landscape Architecture',3,3,3,4,'PCM','Designing parks, gardens, riverfront developments and outdoor public environments.','Physical landscape assessment, planting design and ecological judgment are human.','NATA / state entrance','5 yrs','Rs.60k-1.5L/yr','Rs.4-12 LPA',false],
+['Interior Architecture and Design',3,4,5,5,'Any','Transforming interior spaces through structural design, lighting and aesthetic curation.','Client relationships, physical space decisions and vendor coordination are all irreplaceable.','NATA / private design entrance','4-5 yrs','Rs.60k-1.5L/yr','Rs.4-20 LPA',false],
+['Construction Management',4,2,4,4,'PCM','Overseeing building projects from planning through execution and handover.','On-site judgment, contractor management and quality control require human oversight.','BTech Civil / MBA Construction','4 yrs','Rs.60k-1.5L/yr','Rs.5-20 LPA',false],
+['Real Estate Development',3,2,5,4,'Any','Developing, marketing and managing commercial and residential property projects.','Deal negotiation, market reading and stakeholder management are irreplaceable skills.','Any degree + experience','4+ yrs','Rs.50k-1L/yr','Rs.6-50 LPA commission-based',false],
+['Facility Management',4,2,3,4,'Any','Managing building operations, utilities, maintenance and tenant services.','Physical infrastructure management is AI-assisted but decisions remain human.','Degree / IFMA certificate','3-4 yrs','Rs.40k-80k/yr','Rs.3-12 LPA',false],
+['Heritage Conservation Architecture',3,4,3,5,'PCM','Preserving and restoring historic buildings, monuments and heritage sites.','Physical restoration craftsmanship, materials knowledge and cultural judgment are irreplaceable.','B.Arch + specialisation PG','5+2 yrs','Rs.60k-1.5L/yr','Rs.4-12 LPA',false]
+]},
+{id:'dsgn',name:'Visual and Communication Design',icon:'\ud83c\udfa8',color:'#7C3AED',bg:'#F5F3FF',desc:'Graphic design, UX/UI, product design, animation, VFX and brand communication',careers:[
+['Graphic and Visual Communication Design',4,5,5,3,'Any','Creating visual identities, layouts, print materials and communication campaigns.','AI generates images and templates - direction, cultural intelligence and strategy stay human.','NID DAT / NIFT / UCEED / KSAD Karnataka','4 yrs','NID Rs.5-7L total; KSAD Karnataka Rs.20-40k/yr','Rs.4-20 LPA',true],
+['UX and UI Design',3,4,5,4,'Any','Designing user-centred digital product interfaces and interactive experiences.','Human behaviour empathy, user research and design strategy are irreplaceable.','NID / NIFT / UCEED / private design colleges','4 yrs','Rs.80k-2L/yr','Rs.6-40 LPA',true],
+['IIT B.Des via UCEED',3,4,5,4,'PCM','IIT-brand design degree focusing on visual design, product and communication.','UCEED tests visual aptitude and design thinking - her mandala skills are directly relevant here.','UCEED entrance exam (visual aptitude + reasoning)','4 yrs','Rs.1-2L/yr at IIT','Rs.12-30 LPA IIT placement',true],
+['Product and Industrial Design',3,4,5,4,'PCM','Designing physical products - consumer goods, tools, appliances and furniture.','Tactile design, physical prototyping and material selection require human sensibility.','NID / UCEED / NATA','4 yrs','Rs.80k-2L/yr','Rs.6-25 LPA',false],
+['Animation and Motion Graphics',3,4,5,3,'Any','Creating 2D/3D animated content for film, OTT, TV and digital platforms.','AI generating animation rapidly - creative direction, character and storytelling need human adaptation.','NID / private / Arena / MAAC diploma','3-4 yrs','Rs.50k-2L/yr','Rs.4-15 LPA',false],
+['Game Art and Visual Design',3,4,5,3,'Any','Character design, environment art, concept art and world-building for video games.','AI generates game assets; art direction, character narrative and game feel remain human.','Private design colleges / Arena','3-4 yrs','Rs.50k-2L/yr','Rs.4-18 LPA',false],
+['VFX and Film Visual Effects',3,4,5,3,'Any','Creating digital visual effects, compositing and CGI for film and television.','AI entering VFX production; creative supervision and complex sequences remain human.','Arena / MAAC / NID Film / FTII','2-4 yrs','Rs.60k-2L/yr','Rs.5-25 LPA',false],
+['Illustration',4,5,4,3,'Any','Creating visual narratives for editorial, books, brand and advertising.','AI flooding stock illustration - authentic cultural style and narrative illustration is safer.','NID / BFA Applied Arts / self-taught','4 yrs','Rs.30k-1.5L/yr','Rs.3-15 LPA',false],
+['Photography - Commercial and Event',4,4,4,3,'Any','Commercial, wedding, editorial, product and event photography.','Wedding and event photography are irreplaceable - stock photography market is badly disrupted.','Diploma / BA Visual Communication','1-3 yrs','Rs.20k-80k/yr','Rs.3-15 LPA',false],
+['Packaging Design',4,3,4,3,'Any','Designing product packaging for consumer goods, food and pharmaceuticals.','Physical packaging prototyping and regulatory specifications require human sign-off.','Design degree','4 yrs','Rs.40k-1.2L/yr','Rs.4-12 LPA',false],
+['Exhibition and Museum Display Design',3,3,4,4,'Any','Designing immersive museum exhibitions and large-scale event display environments.','Physical space creation, curatorial narrative and audience flow are human activities.','Design degree / specialisation','4 yrs','Rs.40k-1.2L/yr','Rs.4-12 LPA',false],
+['Brand Identity Design',3,4,5,3,'Any','Creating comprehensive visual identities and brand systems for organisations.','Brand strategy, cultural resonance and consistency frameworks require human judgment.','Design degree','4 yrs','Rs.60k-2L/yr','Rs.5-20 LPA',false]
+]},
+{id:'fash',name:'Fashion Textile and Jewellery Design',icon:'\ud83d\udc57',color:'#EC4899',bg:'#FDF2F8',desc:'Fashion, textile, jewellery, leather, accessory design and styling careers',careers:[
+['Fashion Design',3,4,5,4,'Any','Designing garments, seasonal collections and fashion aesthetics for brands or own label.','Creative direction and handcraft revival are human; AI generates generic templates only.','NIFT entrance (written + situation test)','4 yrs','NIFT Rs.14L total; Sarthak scholarship for low-income families','Rs.7-15 LPA NIFT average',true],
+['Textile Design',4,4,4,4,'Any','Designing fabric patterns, surface treatments, weaves and textile innovations.','Karnataka textile heritage (Ilkal, Dharwad cotton) and craft design are AI-resistant.','NIFT / NID entrance','4 yrs','Rs.60k-2L/yr','Rs.4-12 LPA',false],
+['Jewellery Design',3,4,4,5,'Any','Designing fine jewellery, precious metal pieces and contemporary accessories.','Physical gemstone selection, wax carving, casting and bench finishing are irreplaceable.','NID / JD Institute / Pearl Academy','4 yrs','Rs.60k-2L/yr','Rs.4-15 LPA',false],
+['Leather Design',3,3,4,5,'Any','Designing leather goods - handbags, footwear, belts and luxury accessories.','Material quality assessment, pattern making and physical crafting are human skills.','NIFT / NID','4 yrs','Rs.80k-2L/yr','Rs.4-12 LPA',false],
+['Accessory Design',3,4,4,4,'Any','Designing fashion accessories - bags, eyewear, scarves and seasonal collections.','Physical design prototyping, material sourcing and fit testing are human.','NIFT / design degree','4 yrs','Rs.60k-1.5L/yr','Rs.4-12 LPA',false],
+['Costume Design for Film and Theatre',3,5,3,4,'Any','Designing period and contemporary costumes for film, TV and theatrical productions.','Research-based character costume design and physical sourcing are deeply human work.','NID / NIFT / FTII / performing arts degree','4 yrs','Rs.60k-1.5L/yr','Rs.3-10 LPA',false],
+['Fashion Merchandising',4,3,4,3,'Any','Retail buying, range planning, inventory management and fashion product strategy.','Trend forecasting AI disrupting parts; relationship-based buying and negotiation are safer.','NIFT / FMS / Pearl Academy','4 yrs','Rs.80k-2L/yr','Rs.5-15 LPA',false],
+['Fashion Styling',4,4,4,4,'Any','Curating editorial looks, celebrity styling and visual storytelling through clothing.','Personal taste, stylist-client relationship and creative vision are irreplaceable.','Certificate / NID / NIFT','1-4 yrs','Rs.20k-80k/yr','Rs.3-15 LPA',false],
+['Sustainable Fashion Design',3,4,4,4,'Any','Designing eco-conscious clothing using sustainable materials and circular processes.','Growing premium global market; values-aligned design and craft revival are human-led.','Design degree + sustainability cert','4+1 yrs','Rs.80k-2L/yr','Rs.4-12 LPA',false]
+]},
+{id:'arts',name:'Fine Arts',icon:'\ud83d\udd0c\ufe0f',color:'#F59E0B',bg:'#FFFBEB',desc:'Painting, sculpture, printmaking, ceramics, digital art and applied arts',careers:[
+['Painting - BFA',4,5,3,4,'Arts','Fine art painting across classical, contemporary, portrait and abstract styles.','Original art has human provenance - AI art inflation makes authentic human work premium.','Karnataka Chitrakala Parishath / JJ School / state entrance','4 yrs','Rs.30k-50k/yr govt-subsidised','Rs.2-10 LPA',false],
+['Sculpture',4,4,3,5,'Arts','3D art creation in stone, metal, clay, wood and mixed materials.','Physical sculpting craft and material mastery are entirely irreplaceable by AI.','BFA entrance','4 yrs','Rs.30k-50k/yr','Rs.2-8 LPA',false],
+['Printmaking',4,4,3,5,'Arts','Etching, lithography, woodblock and screen printing as fine art media.','Handmade print processes are artisanal - they become more precious as AI generates images.','BFA entrance','4 yrs','Rs.30k-50k/yr','Rs.2-8 LPA',false],
+['Ceramics and Pottery',4,4,3,5,'Arts','Wheel-thrown and hand-built ceramic art and functional ware.','Hand-crafted ceramics premiums are growing globally as AI expands - artisan value rises.','BFA / craft school / NIDHI schemes','3-4 yrs','Rs.20k-40k/yr','Rs.2-8 LPA',false],
+['Applied Arts - BFA',4,5,4,3,'Arts','Commercial art applications - advertising illustration, book covers and product graphics.','AI disrupting parts of applied design; culturally specific and narrative work is safer.','BFA Applied Arts entrance','4 yrs','Rs.30k-50k/yr','Rs.3-12 LPA',false],
+['Digital Art',4,5,4,3,'Any','Creating art using Procreate, Adobe Fresco and digital tools for screen and print.','AI tools augment digital artists - authentic personal style and cultural roots stay human.','Self-taught / NID / design degree','Self-paced to 4 yrs','Free tools to Rs.1L/yr','Rs.3-15 LPA',false],
+['Mural and Public Art',3,4,3,5,'Arts','Large-scale wall art for public spaces, corporate environments and civic buildings.','Physical scale, site-specificity and community connection are irreplaceable.','BFA portfolio + commissioned entry','4+ yrs','Rs.30k-50k/yr','Rs.2-10 LPA',false],
+['Art Curation and Gallery Management',3,4,3,4,'Arts','Managing art collections, designing exhibitions and programming galleries.','Art expertise, community trust and institutional judgment are human skills.','Art History degree / NID PG / museum studies','4+2 yrs','Rs.40k-1L/yr','Rs.3-8 LPA',false],
+['Art Conservation and Restoration',2,4,3,5,'Arts','Physically restoring damaged artworks and preventing deterioration of cultural heritage.','Irreplaceable manual restoration skill - AI cannot repair a canvas or bronze sculpture.','BFA + specialised conservation PG','4+2 yrs','Rs.50k-1.5L/yr','Rs.3-10 LPA',false]
+]},
+{id:'dance',name:'Performing Arts - Dance',icon:'\ud83d\udc83',color:'#10B981',bg:'#ECFDF5',desc:'Classical, folk, contemporary dance forms and dance therapy careers',careers:[
+['Bharatanatyam - Guru and Performer',4,5,4,5,'Arts','Classical Tamil Nadu dance - abhinaya, nritta and thematic performance and teaching.','Live classical dance performance and guru-shishya transmission are entirely irreplaceable by AI.','BA Performing Arts / BPA - Mysore or Bangalore University','3-4 yrs','Rs.5k-30k/yr govt college','Rs.20k-80k/mo own academy',true],
+['Kuchipudi - Classical Dance',4,4,3,5,'Arts','Andhra Pradesh classical dance form with expressive narrative and music integration.','Embodied classical performance and cultural transmission cannot be replicated by AI.','BA Performing Arts','3-4 yrs','Rs.5k-30k/yr','Rs.15k-60k/mo',false],
+['Kathak - Classical Dance',3,4,3,5,'Arts','North Indian classical dance emphasising intricate footwork and expressive storytelling.','Classical dance transmission involving physical correction and cultural depth is irreplaceable.','BA Performing Arts / Prayag Sangeet Samiti','3-4 yrs','Rs.10k-40k/yr','Rs.15k-60k/mo',false],
+['Odissi - Classical Dance',3,4,3,5,'Arts','Odisha classical dance with sculptural postures and devotional bhakti themes.','Spiritual-physical embodied Odissi performance cannot be generated by AI.','BA Performing Arts','3-4 yrs','Rs.10k-40k/yr','Rs.15k-50k/mo',false],
+['Mohiniyattam - Classical Dance',3,4,3,5,'Arts','Kerala classical dance emphasising graceful feminine expression and lasya.','This delicate classical tradition requires live physical transmission and is AI-immune.','BA Performing Arts','3-4 yrs','Rs.10k-40k/yr','Rs.15k-50k/mo',false],
+['Yakshagana - Karnataka Classical',4,4,3,5,'Arts','Karnataka unique musical theatre tradition with elaborate costumes and improvisation.','Extremely Karnataka-specific; strong local demand, government patronage and cultural respect.','State performing arts colleges / Karnataka Sangha','Diploma to degree','Rs.5k-20k/yr','Rs.15k-50k/mo',false],
+['Karnataka Folk Dance - Dollu Kunitha etc',4,4,3,5,'Arts','Karnataka folk dance traditions including Dollu Kunitha, Veeragase and Kamsale.','Living cultural heritage with strong government patronage and rural and urban demand.','State cultural institutions / Karnataka Folklore University','Certificate to degree','Rs.5k-15k/yr','Rs.15k-40k/mo',false],
+['Contemporary and Experimental Dance',3,4,3,5,'Arts','Modern, post-modern and experimental dance forms for performance art and festivals.','Embodied creative experimentation is entirely irreplaceable by AI.','BA Dance / private studios / NSD movement','3-4 yrs','Rs.20k-60k/yr','Rs.15k-60k/mo',false],
+['Choreography',3,5,4,5,'Arts','Creating, directing and staging dance compositions for stage, film and screen.','Creative artistic vision, spatial design and direction of human dancers are irreplaceable.','BPA + experience building','5+ yrs total','Rs.30k-1L/yr','Rs.30k-2L/mo',false],
+['Dance Therapy',3,5,4,5,'Arts','Using movement and dance clinically for psychological and physical healing.','The embodied therapeutic healing relationship cannot be replicated by any AI system.','BA/BSc Psychology + Dance Therapy PG','5-6 yrs total','Rs.40k-1.5L/yr','Rs.25k-80k/mo',false],
+['Film and TV Choreography',2,4,4,5,'Arts','Directing song sequences, group numbers and movement for film and television.','Choreographing live human bodies for camera - creative and physical - is irreplaceable.','Experience-based career from dance background','5+ yrs','Highly variable','Rs.1-10L per project',false],
+['Ministry of Culture Dance Fellowship',3,5,3,5,'Arts','Government cultural fellowships for outstanding classical and folk dancers.','Government cultural patronage protects classical arts - fully AI-safe income stream.','Outstanding performance + ministry application','5+ yrs experience','Performance-based','Rs.10k-25k/mo fellowship',false]
+]},
+{id:'musc',name:'Performing Arts - Music',icon:'\ud83c\udfb5',color:'#059669',bg:'#F0FDF4',desc:'Carnatic, Hindustani, Western, music production, therapy and music education',careers:[
+['Carnatic Veena - Performer and Teacher',4,5,4,5,'Arts','Classical South Indian Veena performance, recording and teaching.','Authentic Carnatic performance is culturally and musically irreplaceable by any AI system.','BA Music (Carnatic) / KSNA graded exams','3-5 yrs','Rs.5k-15k/yr state university','Rs.20k-80k/mo',true],
+['Carnatic Music - Vocal',4,5,4,5,'Arts','Classical South Indian vocal music with deep raga, tala and manodharma mastery.','Voice, presence and live classical performance are irreplaceable.','BA Music / KSNA graded exams','3-5 yrs','Rs.5k-15k/yr','Rs.20k-80k/mo',false],
+['Hindustani Music - Vocal or Instrumental',3,4,3,5,'Arts','North Indian classical music in Kirana, Jaipur, Agra or other gharanas.','Classical music transmission is entirely a human guru-shishya process.','BA Music (Hindustani) / Sangeet degree','3-5 yrs','Rs.10k-40k/yr','Rs.15k-60k/mo',false],
+['Western Classical Music',2,3,3,5,'Arts','Piano, violin, guitar or orchestral instrument in Western classical tradition.','Concert performance is live, embodied and irreplaceable - India market is small though.','Private conservatory / Trinity / ABRSM grade path','5+ yrs training','Rs.50k-2L/yr','Rs.15k-60k/mo',false],
+['Music Production and Sound Engineering',3,4,5,3,'Any','Recording, mixing, mastering and producing music for commercial, film and digital release.','AI generating tracks - producer ear, artist direction and emotional curation still needed.','Private audio institutes / online programs','1-3 yrs','Rs.30k-1.5L/yr','Rs.4-25 LPA',false],
+['Film Scoring and Background Music',2,4,5,3,'Any','Composing original scores, background music and songs for film and television.','AI generates generic film music - great composers with distinct emotional voice still prized.','Music degree + film industry entry','5+ yrs','Rs.30k-1L/yr','Rs.1-10L per film',false],
+['Sound Design',3,3,4,3,'Any','Creating audio environments, Foley effects and sonic worlds for film, games and media.','Creative sound artistry is still human; technical routine tasks are at risk.','Audio institute / degree','1-3 yrs','Rs.30k-1L/yr','Rs.4-15 LPA',false],
+['Music Therapy',3,5,4,5,'Arts','Using music clinically for psychological healing, neurological rehabilitation and wellbeing.','The live musical therapeutic relationship and emotional attunement cannot be replaced.','BA Music + Music Therapy PG (NAMT recognised)','5-6 yrs total','Rs.40k-1.5L/yr','Rs.25k-80k/mo',false],
+['Government School Music Teacher',5,5,5,5,'Arts','Teaching Music in Karnataka government schools via PSC TGT or PGT Music post.','Government employment + embodied music teaching = maximum possible AI safety.','BA Music (Carnatic) + B.Ed + Karnataka PSC exam','5 yrs total','Rs.25k-55k total investment','Rs.35k-55k/mo + DA + HRA + pension',true],
+['All India Radio - AIR Artist',3,4,3,5,'Arts','Empanelled artist performing on AIR programs, festivals and recorded broadcasts.','Live radio performance and artistic recording require human musicians always.','KSNA / ABGMV advanced exams + AIR audition','5+ yrs to qualify','Performance-based','Grade-based recurring fees',false],
+['Ethnomusicology - Research',2,4,2,5,'Arts','Academic study of world musical traditions, folk music documentation and analysis.','Research-based cultural music documentation is irreplaceable human scholarship.','Musicology degree + MA + PhD','8+ yrs total','Rs.50k-1.5L/yr','Rs.3-8 LPA',false],
+['DJing and Electronic Music',4,3,4,3,'Any','Live electronic music performance, beat production and DJ sets.','Live DJ performance has irreducible human energy; production tools face AI competition.','Self-taught / short courses','Self-paced','Low investment','Rs.2-10L per show senior',false]
+]},
+{id:'film',name:'Theatre Film and Broadcasting',icon:'\ud83c\udfa6',color:'#F97316',bg:'#FFF7ED',desc:'Theatre, film direction, screenwriting, cinematography, TV, YouTube and radio',careers:[
+['Theatre Acting and Direction',3,4,3,5,'Any','Live stage performance, theatrical direction and production in Indian and world theatre.','Live theatre is inherently and permanently human - cannot be replaced by technology.','NSD New Delhi / State Drama Schools / BA Theatre','3-4 yrs','Rs.20k-80k/yr','Rs.15k-80k/mo',false],
+['Film Direction',2,4,4,4,'Any','Directing narrative feature films, short films and documentary storytelling.','Creative vision, actor direction, story and cinematic language are irreplaceable.','FTII Pune / SRFTI Kolkata / private film school','2-4 yrs','Rs.1-3L/yr','Project-based; highly variable',false],
+['Screenwriting',3,4,4,3,'Any','Writing feature film scripts, TV serials, OTT web series and dialogue.','Human narrative truth, emotional specificity and cultural depth stay essential.','FTII / FWA / private writing programs','2-4 yrs','Rs.20k-1L/yr','Rs.3-15 LPA',false],
+['Cinematography',3,4,4,4,'Any','Camera operation, lighting design and visual language for film and television.','Artistic visual decisions and real-time on-set creative judgment are irreplaceable.','FTII / private film school','3-4 yrs','Rs.80k-2L/yr','Rs.4-25 LPA',false],
+['Film Editing',3,3,4,3,'Any','Assembling raw footage into coherent, emotionally resonant narrative films.','AI editing tools growing - but story sense, rhythm and narrative instinct stay human.','FTII / private / online specialisation','2-4 yrs','Rs.50k-1.5L/yr','Rs.3-15 LPA',false],
+['Production Design and Art Direction',2,4,4,4,'Any','Designing the complete visual aesthetic - sets, props, colour palettes for films.','Physical set construction, period research and art direction are irreplaceable human work.','NID / NIFT / FTII','4+ yrs','Rs.80k-2L/yr','Rs.4-15 LPA',false],
+['Makeup Artistry for Film and TV',4,3,3,5,'Any','Creating character makeup, beauty looks and prosthetics for screen productions.','Physical application of makeup, prosthetics and special effects on actors is irreplaceable.','Certificate / short diploma','6 months-2 yrs','Rs.10k-50k total course','Rs.20k-1L/mo',false],
+['Documentary Filmmaking',3,4,3,4,'Any','Creating factual films on social, cultural, environmental and political subjects.','Ground-level reporting, source trust-building and cinematic storytelling are irreplaceable.','Film school / journalism degree + film training','2-4 yrs','Rs.50k-1.5L/yr','Rs.3-10 LPA',false],
+['TV Production',3,3,3,3,'Any','Managing television show production, floor management and broadcast operations.','Live TV floor judgment and production management still require human coordinators.','Mass communication / film degree','3-4 yrs','Rs.40k-1L/yr','Rs.3-12 LPA',false],
+['YouTube Content Production',4,4,4,3,'Any','Creating original long-form video content, building audience and monetising a channel.','Authentic personality, storytelling and community are irreplaceable - AI floods generic content.','Self-taught / YouTube Creator Academy','Self-paced','Low investment','Rs.1-10L/mo (mature channel)',false],
+['Podcast Production and Hosting',4,3,3,3,'Any','Producing spoken-word audio shows and building loyal listener communities.','Voice personality, editorial curation and host connection are human differentiators.','Self-taught / short audio course','Months','Minimal investment','Rs.1-5L/mo (mature show)',false],
+['Radio Broadcasting - RJ',4,3,3,3,'Any','Live and recorded radio content presentation and audience engagement.','RJ personality, live banter and voice identity are irreplaceable human assets.','Mass communication / journalism degree','3-4 yrs','Rs.15k-40k/yr','Rs.15k-60k/mo',false],
+['Film Acting',1,4,4,5,'Any','Performing lead, supporting and character roles in feature films and OTT content.','Acting is irreplaceable - but entry is extremely competitive and unpredictable.','NSD / professional acting school / self-built','2-5+ yrs','Rs.30k-1L/yr school','Rs.50k to crores (highly variable)',false]
+]},
+{id:'jour',name:'Journalism and Media',icon:'\ud83d\udcf0',color:'#6366F1',bg:'#EEF2FF',desc:'Print, digital, broadcast journalism, PR, advertising and content creation',careers:[
+['Digital and Online Journalism',4,3,4,3,'Any','Online news reporting, multimedia storytelling and digital content for news platforms.','Digital journalism adapting to AI tools - investigative and visual journalism is safer.','BA JMC / IIMC Delhi','3-4 yrs','IIMC Rs.30k/yr total govt; state Rs.5k-25k/yr','Rs.3-10 LPA',false],
+['Print Journalism',4,3,3,3,'Any','Reporting, writing and editing news for newspapers and magazines.','Long-form investigative print journalism is safer; routine news summaries are at AI risk.','BA JMC / IIMC','3-4 yrs','Rs.5k-30k/yr','Rs.2.5-8 LPA',false],
+['TV and Broadcast Journalism',3,3,4,3,'Any','On-screen reporting, news anchoring and broadcast news presentation.','On-ground journalism and presenter presence are human; studio operations partly automated.','BA JMC / IIMC / broadcast cert','3-4 yrs','Rs.20k-60k/yr','Rs.3-12 LPA',false],
+['Photo Journalism',4,4,3,3,'Any','Photographing news events, conflicts, culture and human interest stories for publication.','Being physically present at real events is irreplaceable - AI cannot photograph a protest.','Photography diploma / BA JMC + photography','2-4 yrs','Rs.20k-60k/yr','Rs.2.5-10 LPA',false],
+['Investigative Journalism',3,3,4,4,'Any','Exposing corruption, wrongdoing and systemic failures through deep research and reportage.','Source-building, on-ground investigation and legal risk assessment are irreplaceable.','IIMC / BA JMC + years of experience','5+ yrs total','Rs.20k-60k/yr','Rs.4-15 LPA',false],
+['Public Relations - PR',4,3,4,3,'Any','Managing media relationships, brand reputation and organisational communications.','Relationship management, crisis judgment and messaging strategy are human skills.','BA JMC / BBA degree','3-4 yrs','Rs.30k-80k/yr','Rs.4-15 LPA',false],
+['Advertising and Creative Copywriting',4,4,4,3,'Any','Writing compelling advertising campaigns, brand narratives and persuasive copy.','Cultural insight, emotional resonance and creative strategy in ads remain human.','Mass comm / design degree','3-4 yrs','Rs.30k-80k/yr','Rs.4-15 LPA',false],
+['Technical Writing',4,2,4,2,'Any','Writing product manuals, API documentation and technical instructional content.','AI actively generating technical documentation - one of the highest displacement risks.','Degree + technical writing certification','3+ yrs','Rs.20k-60k/yr','Rs.4-12 LPA',false],
+['Science Communication',3,3,3,3,'PCB','Translating complex science for public understanding through writing and media.','Human judgment, trust and ability to simplify without distorting are irreplaceable.','Science degree + writing or communication','5+ yrs total','Rs.30k-80k/yr','Rs.3-10 LPA',false],
+['Sports Journalism',3,3,3,3,'Any','Reporting on sporting events, athletes, leagues and sporting culture.','Match reporting partly automated; human interest, analysis and commentary are safer.','BA JMC / sports background','3-4 yrs','Rs.20k-50k/yr','Rs.3-10 LPA',false],
+['Content Creation - Social Media',5,3,5,2,'Any','Building audiences through original social media content and personal brand building.','Generic content automated - authentic personal brand with unique identity is irreplaceable.','Self-built','Self-paced','Minimal','Rs.50k-10L/mo (variable)',false]
+]},
+{id:'biz',name:'Business and Management',icon:'\ud83d\udcbc',color:'#64748B',bg:'#F8FAFC',desc:'Business administration, marketing, HR, entrepreneurship and management careers',careers:[
+['BBA - General Management',4,2,4,3,'Any','3-year undergraduate foundation in management, marketing, finance and operations.','Management decisions and leadership are human - adapt to data-driven management tools.','State / private entrance','3 yrs','Rs.30k-1L/yr','Rs.3-10 LPA',false],
+['MBA - General Management',3,2,5,3,'Any','Postgraduate business leadership degree for senior management and strategy roles.','Strategic business judgment, leadership and stakeholder management are irreplaceable.','CAT / MAT / XAT / state MBA entrance','2 yrs PG','Rs.1-25L varies by college','Rs.8-40 LPA',false],
+['Marketing Management',4,3,4,3,'Any','Managing brand strategy, marketing campaigns and customer relationship programs.','Brand strategy, market intuition and customer psychology are human judgment calls.','MBA / BBA','3-5 yrs','Rs.50k-2L/yr','Rs.4-20 LPA',false],
+['Human Resources Management',4,2,4,3,'Any','Recruiting, developing, managing and retaining organisational talent.','People empathy, cultural fit assessment and conflict resolution remain human.','MBA / BBA HR','3-5 yrs','Rs.50k-1.5L/yr','Rs.4-15 LPA',false],
+['Operations and Supply Chain Management',4,2,4,3,'PCM','Managing production processes, logistics networks and supply chain systems.','Complex multi-stakeholder coordination and disruption management are human.','MBA / BTech + MBA','4-5 yrs','Rs.60k-1.5L/yr','Rs.5-20 LPA',false],
+['International Business',3,2,5,3,'Any','Global trade operations, cross-border markets and international business strategy.','Cultural negotiation, diplomatic trade skills and relationship management are human.','MBA / BBA with IB specialisation','3-5 yrs','Rs.60k-2L/yr','Rs.5-25 LPA',false],
+['Entrepreneurship',4,3,5,3,'Any','Starting, building and running new business ventures from idea to scale.','Vision, risk judgment, resilience and leadership are the most irreplaceable human traits.','Any degree + initiative','Variable','Self-funded','Rs.0 to unlimited',false],
+['E-commerce Management',4,3,5,3,'Any','Running online retail, marketplace operations and digital commerce strategy.','E-commerce strategy, vendor relationships and customer experience remain human.','BBA / MBA / e-commerce cert','3-5 yrs','Rs.40k-1.5L/yr','Rs.4-20 LPA',false],
+['Event Management',4,4,4,4,'Any','Planning, coordinating and executing weddings, corporate events and large gatherings.','On-ground logistics, client experience management and crisis response are irreplaceable.','Event management degree / diploma','3 yrs','Rs.20k-60k/yr','Rs.3-15 LPA',false],
+['Retail Management',5,2,3,3,'Any','Managing physical and online retail store operations and customer experience.','In-store experience, team leadership and local customer relationships are human.','BBA / retail management diploma','3 yrs','Rs.20k-60k/yr','Rs.3-10 LPA',false],
+['Sports Management',3,3,4,4,'Any','Managing sports teams, athlete careers, events and sports business partnerships.','Athlete relationships, deal-making and event management are irreplaceable human skills.','MBA Sports / BBA + sports experience','3-5 yrs','Rs.50k-1.5L/yr','Rs.4-15 LPA',false],
+['Arts and Culture Management',3,4,3,4,'Any','Managing cultural organisations, art galleries, museums and creative businesses.','Cultural curation, fundraising relationships and community trust are human activities.','MBA Arts Admin / arts management degree','3-5 yrs','Rs.40k-1L/yr','Rs.3-10 LPA',false],
+['Digital Marketing',5,3,5,2,'Any','Managing SEO, paid campaigns, social media and email marketing for organisations.','Generic campaign execution being automated - strategy, brand and creativity stay human.','BBA / Google + Meta + HubSpot certifications','3 yrs + certs','Rs.30k-80k + free certs','Rs.3-15 LPA',false],
+['NGO and Social Enterprise Management',4,3,3,4,'Any','Managing non-profit organisations, CSR programs and social impact initiatives.','Community trust, stakeholder empathy and social work are entirely irreplaceable by AI.','Social work / MBA / any degree + NGO exp','3-5 yrs','Rs.30k-80k/yr','Rs.3-8 LPA',false],
+['Hotel Management',4,3,4,4,'Any','Managing hotel operations, guest services, housekeeping and food and beverage.','Physical hospitality and personal guest experience are irreplaceable.','NCHMCT JEE / state HM entrance','3-4 yrs','Rs.30k-1L/yr','Rs.3-10 LPA',false]
+]},
+{id:'fin',name:'Finance and Accounting',icon:'\ud83d\udcb0',color:'#0F766E',bg:'#F0FDFA',desc:'CA, CMA, CS, investment banking, actuarial science, banking and financial services',careers:[
+['Chartered Accountancy - CA',3,1,5,3,'Com','Audit, taxation, financial reporting and advisory for organisations and HNIs.','Strategic tax advice, complex audit judgment and client trust remain human responsibilities.','CA Foundation then Intermediate then Final (ICAI)','5+ yrs','ICAI exams Rs.5k-15k + self-study','Rs.6-40 LPA',false],
+['CMA - Cost Management Accounting',4,1,4,3,'Com','Cost accounting, management accounting and financial performance analysis.','Industry cost optimisation and management decision support remain human.','CMA Foundation then Intermediate then Final','4+ yrs','Rs.3k-10k + self-study','Rs.5-20 LPA',false],
+['Company Secretary - CS',4,1,4,3,'Com','Corporate governance, legal compliance, secretarial practice and board advisory.','Regulatory interpretation and board-level advice require human legal judgment.','CS Foundation then Executive then Professional','4+ yrs','Rs.3k-10k + self-study','Rs.5-18 LPA',false],
+['BCom or BBA Finance',4,1,4,3,'Com','Undergraduate finance and commerce degree covering accounting, economics and finance.','Foundation for further specialisation in finance, banking or accounting.','State / private entrance','3 yrs','Rs.15k-60k/yr','Rs.3-8 LPA',false],
+['Investment Banking',2,1,5,3,'Any','Advising corporations on mergers, acquisitions, IPOs and capital raising.','Complex deal structuring and high-stakes client relationships are irreplaceable.','Top MBA (IIM / ISB / FMS)','MBA 2 yrs','Rs.5-25L/yr MBA','Rs.15-80 LPA',false],
+['Actuarial Science',2,2,5,4,'PCM','Mathematical risk modelling and premium pricing for insurance and pension funds.','Complex probabilistic modelling and scenario interpretation remain specialised human work.','ACET entrance + actuary exam series (IFOA/IAI)','5-8 yrs','Self-study + exam fees','Rs.8-50 LPA',false],
+['Insurance - Underwriting and Sales',5,1,4,3,'Any','Insurance product sales, underwriting, claims management and risk assessment.','Complex underwriting judgment and long-term client relationships are human.','Any degree + IRDA certification','3+ yrs','Rs.20k-50k/yr','Rs.3-15 LPA',false],
+['Tax Consulting',4,1,4,2,'Com','Individual and corporate tax planning, filing, compliance and advisory.','AI automating routine tax filing rapidly - strategic tax planning is safer.','CA / LLB / tax cert','4+ yrs','Rs.20k-60k/yr','Rs.3-20 LPA',false],
+['Banking - PO and Officer Roles',5,1,4,3,'Any','Public sector banking officer, branch management and customer banking services.','Relationship banking and financial supervision are human activities.','IBPS / SBI / RBI Grade B exam','Exam prep 6-12 mo','Rs.5k-15k coaching','Rs.3-8 LPA',false],
+['Stock Market and Equity Research',4,2,4,3,'Any','Equity research, portfolio analysis and securities trading advisory.','Algorithmic trading growing; fundamental analysis and client advice remain human.','NISM certs + degree','2-4 yrs','Rs.30k-80k/yr + certs','Rs.4-25 LPA',false],
+['Wealth Management - CFP',3,2,5,3,'Any','Managing HNI client investment portfolios and comprehensive financial planning.','Life financial advice, estate planning and client trust are human responsibilities.','CFP certification + degree','4-6 yrs','Rs.50k-1.5L/yr','Rs.6-30 LPA',false],
+['Financial Analysis and Business Analytics',3,2,5,4,'PCM','Financial modelling, business performance analysis and data-driven investment research.','Strategic financial interpretation and business judgement remain human.','BTech / BBA + CFA / analytics cert','3-5 yrs','Rs.60k-1.5L/yr','Rs.6-25 LPA',false]
+]},
+{id:'law',name:'Law and Legal Services',icon:'\u2696\ufe0f',color:'#92400E',bg:'#FFFBEB',desc:'All branches of law - civil, criminal, corporate, IPR, family, judiciary and legal aid',careers:[
+['Civil Law Practice',4,2,4,4,'Any','Property disputes, contract enforcement, landlord-tenant and civil litigation.','Courtroom advocacy, client trust and legal strategy are irreplaceable by any AI.','CLAT / KLEE + BA LLB (5 yrs)','5 yrs','Govt law college Rs.5k-15k/yr','Rs.15k-3L/mo (builds over time)',false],
+['Criminal Law Practice',4,2,4,4,'Any','Prosecution and defense in criminal courts - bail, trial and appeals.','Trial advocacy, evidence analysis and client defense are human responsibilities.','CLAT + BA LLB','5 yrs','Rs.5k-15k/yr','Rs.15k-2L/mo',false],
+['Corporate Law',3,2,5,3,'Any','Mergers, acquisitions, company compliance, contracts and corporate governance.','AI automating legal research but strategic corporate advice and deal structuring are human.','CLAT + NLU or BA LLB','5 yrs','NLU Rs.1-2L/yr','Rs.8-40 LPA',false],
+['IPR - Intellectual Property Rights',3,3,5,4,'Any','Patents, trademarks, copyright protection and creative rights litigation.','IP strategy, creative rights valuation and cross-border filing are human specialisations.','CLAT + LLB + IP specialisation PG','5+1 yrs','Rs.1-2L/yr','Rs.8-30 LPA',false],
+['Environmental and Climate Law',3,3,4,4,'Any','Legal work on pollution control, forest rights and climate regulation.','Environmental litigation, policy advocacy and tribal rights cases are human.','CLAT + LLB + environmental law PG','5+1 yrs','Rs.80k-2L/yr','Rs.4-15 LPA',false],
+['Cyber Law and Data Privacy',3,3,5,4,'Any','Legal regulation of digital crime, data protection and technology governance.','Interpreting rapidly evolving technology law requires human legal expertise.','CLAT + LLB + cyber law cert','5+1 yrs','Rs.80k-2L/yr','Rs.6-25 LPA',false],
+['Entertainment and Media Law',3,4,4,4,'Any','Film, music, publishing and media industry contracts, rights and royalties.','Creative industry rights negotiation and entertainment contract strategy are human.','CLAT + LLB + entertainment focus','5+1 yrs','Rs.80k-2L/yr','Rs.5-20 LPA',false],
+['International Law',2,2,5,4,'Any','Treaties, international trade law and cross-border dispute resolution.','Diplomatic legal work and international arbitration are inherently human.','NLU + LLM International (abroad)','5+2 yrs','Rs.2-5L/yr','Rs.8-40 LPA',false],
+['Family Law',4,2,4,5,'Any','Divorce, child custody, matrimonial property and adoption legal matters.','Deeply personal legal counsel involving grief, trauma and family is irreplaceable by AI.','CLAT + BA LLB','5 yrs','Rs.5k-15k/yr','Rs.15k-1.5L/mo',false],
+['Labour and Employment Law',4,2,4,4,'Any','Employee disputes, industrial relations, trade union cases and labour rights.','Worker advocacy and industrial tribunal representation are human roles.','CLAT + LLB','5 yrs','Rs.5k-15k/yr','Rs.15k-1.5L/mo',false],
+['Judiciary - Magistrate or Judge',3,2,5,5,'Any','Adjudicating civil and criminal cases as a judicial officer in state courts.','Legal judgment, constitutional interpretation and fair sentencing are irreplaceable.','LLB + State Judicial Service exam','5+3 yrs','Rs.10k-40k/yr','Rs.40k-1.5L/mo + perks',false],
+['Legal Aid and Public Interest Law',4,3,3,5,'Any','Providing free legal help to marginalised individuals and communities.','Access-to-justice work is deeply human, social and empathy-driven.','LLB + legal aid organisation work','5 yrs','Rs.5k-15k/yr','Rs.20k-60k/mo',false]
+]},
+{id:'govt',name:'Government and Civil Services',icon:'\ud83c\udfd9\ufe0f',color:'#1E40AF',bg:'#EFF6FF',desc:'IAS, IPS, KAS, railways, PSUs, banking, SSC and all central and state government careers',careers:[
+['IAS - Indian Administrative Service',3,2,5,5,'Any','District administration, policy implementation and national governance at senior levels.','Policy and governance are constitutionally protected human roles - maximum AI safety.','UPSC CSE Prelims then Mains then Interview','Degree + 4-7 yrs prep','Rs.10k-25k/yr + coaching','Rs.56,100/mo + enormous perks, housing, pension',true],
+['IPS - Indian Police Service',3,2,5,5,'Any','Police administration, crime investigation and law enforcement leadership.','Policing requires human judgment, community trust and constitutional accountability.','UPSC CSE (same as IAS)','4-7 yrs','Same as IAS','Rs.56,100/mo + perks',false],
+['IFS - Indian Foreign Service',2,2,5,5,'Any','India diplomatic and consular service - embassies, trade missions and diplomacy.','Diplomacy, cultural navigation and international negotiation are irreplaceable human skills.','UPSC CSE (high rank needed)','5-8 yrs','Same as IAS','Rs.60k/mo abroad + HRA + extensive perks',false],
+['KAS - Karnataka Administrative Service',4,2,5,5,'Any','Karnataka state civil service - district administration and state government leadership.','State administration with same legal and constitutional protections as IAS.','KPSC KAS Prelims then Mains then Interview','2-4 yrs prep','Rs.5k-15k coaching','Rs.40k-70k/mo + perks',true],
+['Railway Services - RRB NTPC or JE or ALP',5,2,4,4,'Any','Railway operations, commercial, technical and officer roles across Indian Railways.','Physical railway operations and infrastructure management are government-protected work.','RRB NTPC / JE / ALP exams','Exam prep 6-12 months','Rs.5k-10k coaching','Rs.20k-60k/mo + benefits',false],
+['Customs and Excise - CBIC',3,2,4,4,'Any','Managing import and export compliance, customs duty assessment and enforcement.','Physical customs inspection and revenue enforcement are irreplaceable roles.','UPSC CSE or CBIC departmental exam','3-5 yrs','Rs.10k-25k coaching','Rs.35k-60k/mo',false],
+['Income Tax Department',3,2,4,3,'Com','Tax assessment, investigation and audit for the Central Board of Direct Taxes.','Complex tax evasion cases and assessment need human investigators and judgment.','UPSC / SSC CGL then Income Tax Inspector','3-5 yrs','Rs.10k-25k coaching','Rs.35k-60k/mo',false],
+['PSU Jobs - ONGC ISRO BSNL etc',4,2,4,4,'PCM','Public sector undertaking technical and management roles in government enterprises.','Strategic government enterprise roles have strong employment protection.','GATE score + PSU interview','5+ yrs (GATE prep + degree)','Rs.1-2L/yr engineering','Rs.40k-1L/mo',false],
+['SSC CGL - Central Government',5,2,4,3,'Any','Central government clerical and officer grade jobs across all departments.','Government employment is constitutionally protected - some admin tasks face AI risk.','SSC CGL exam (Tier I-III)','Exam prep 6-12 months','Rs.5k-15k coaching','Rs.25k-55k/mo',false],
+['RBI and Nationalised Bank Officer',4,2,4,3,'Any','Reserve Bank and nationalised bank grade A or B officer roles.','Relationship banking, financial regulation and supervision are human activities.','IBPS PO / RBI Grade B exam','Exam prep 6-12 months','Rs.10k-25k coaching','Rs.35k-80k/mo',false],
+['State Police - SI or Sub-Inspector',4,2,4,4,'Any','State police investigation, community policing and law enforcement.','Investigation, community safety and policing judgment are irreplaceable.','State PSI or PI competitive exam','Exam prep 6 months','Rs.5k-10k coaching','Rs.30k-55k/mo',false],
+['Postal Services and Gramin Dak Sevak',5,1,3,3,'Any','Government postal delivery, post office services and rural connectivity.','Physical delivery and community postal services still require human workers.','India Post exam','Minimal prep','Minimal','Rs.12k-25k/mo',false]
+]},
+{id:'def',name:'Defence and Security Forces',icon:'\ud83d\udee1\ufe0f',color:'#374151',bg:'#F9FAFB',desc:'Army, Navy, Air Force, paramilitary, police, fire and national security careers',careers:[
+['Indian Army Officer - NDA or CDS',4,2,5,5,'PCM','Commissioned officer leading troops, operations and national defence.','National defence is government-protected, irreplaceable human role - maximum AI safety.','NDA (after 12th PCM) or CDS (after graduation)','3-4 yrs training at IMA or OTA','Rs.50k-1L/yr training','Rs.56k-1.5L/mo + allowances, housing, pension',false],
+['Indian Navy Officer',3,2,5,5,'PCM','Commissioned officer for naval operations, submarines and maritime security.','Maritime operations at sea require human judgment under extreme pressure.','NDA / CDS + SSB interview','3-4 yrs training','Same as Army','Rs.56k-1.5L/mo + perks',false],
+['Indian Air Force - Pilot',3,3,5,5,'PCM','Flying combat, transport and training aircraft for the Indian Air Force.','Pilot-in-command decision authority remains human - autonomous combat flight is decades away.','NDA / AFCAT + SSB interview','3-4 yrs training','Same as Army','Rs.56k-1.5L/mo + perks',false],
+['IAF - Technical and Ground Duty',4,2,4,4,'PCM','Maintaining aircraft, radar systems and air defence equipment as technical officer.','Technical defence engineering and systems maintenance are government-protected.','AFCAT Technical','3-4 yrs training','Same as Army','Rs.40k-80k/mo',false],
+['CRPF BSF CISF - Assistant Commandant',4,2,4,5,'Any','Paramilitary officer for internal security, border force and industrial security.','Physical security operations and border protection are irreplaceable human roles.','UPSC CAPF AC exam','3 yrs prep + training','Rs.10k-20k coaching','Rs.40k-80k/mo + perks',false],
+['State Police - Inspector',4,2,4,4,'Any','State police investigation, station management and community law enforcement.','On-ground policing, investigation and court testimony are irreplaceable.','State PSI or PI competitive exam','6-12 mo prep','Rs.5k-10k coaching','Rs.30k-60k/mo',false],
+['Indian Coast Guard',3,2,4,5,'PCM','Maritime security, search and rescue, and anti-smuggling operations at sea.','Sea rescue judgment and maritime security are irreplaceable human roles.','Coast Guard Navik or Asst Commandant exam','2-4 yrs training','Rs.10k-20k coaching','Rs.35k-70k/mo',false],
+['Cybersecurity Defence - DRDO or NIC',3,3,5,4,'PCM','Protecting national digital infrastructure, defence networks and government data.','State-backed cybersecurity is AI-augmented - human defenders direct and oversee AI tools.','Engineering degree + DRDO / NIC / ISRO hiring','Engineering + clearance','Rs.1-2L/yr','Rs.50k-1.5L/mo',false],
+['Fire Services Officer',4,2,3,5,'Any','Firefighting, hazardous material response and emergency rescue operations.','Physical firefighting and rescue cannot be automated - entirely irreplaceable.','State fire services exam + physical test','Diploma + training','Rs.10k-25k total','Rs.25k-50k/mo',false],
+['Disaster Management Officer',4,3,3,5,'Any','Emergency planning, crisis response coordination and disaster rehabilitation.','Crisis coordination involving human suffering and real-time decision-making is irreplaceable.','Any degree + NDMA or state training','3-5 yrs','Rs.30k-80k/yr','Rs.3-10 LPA',false]
+]},
+{id:'edu',name:'Education and Teaching',icon:'\ud83d\udcda',color:'#7C3AED',bg:'#F5F3FF',desc:'All teaching roles - government and private school, college, university and EdTech',careers:[
+['Government School Music Teacher',5,5,5,5,'Arts','Teaching Music in Karnataka government schools via PSC TGT or PGT Music post.','Government employment + embodied music teaching = maximum possible AI safety anywhere.','BA Music (Carnatic) + B.Ed + Karnataka PSC exam','5 yrs total','Rs.25k-55k total investment','Rs.35k-55k/mo + DA + HRA + pension',true],
+['Government School Art Teacher',5,4,5,5,'Arts','Teaching Art in Karnataka government schools via PSC TGT or PGT Art post.','Government employment + creative arts education = maximum AI safety and job security.','BFA + B.Ed (Fine Arts) + Karnataka PSC exam','6 yrs total','Rs.30k-60k total','Rs.35k-55k/mo + DA + HRA + pension',true],
+['Government School Dance Teacher',5,5,5,5,'Arts','Teaching Dance or Performing Arts in Karnataka government schools via PSC.','Physical dance education + government employment = perfect AI safety combination.','BA Performing Arts or BPA + B.Ed + Karnataka PSC','5 yrs total','Rs.25k-50k total','Rs.35k-55k/mo + DA + HRA + pension',true],
+['Primary School Teacher - Government',5,3,4,5,'Any','Teaching Classes 1 to 5 in government schools across Karnataka.','Child learning and emotional development require irreplaceable human presence and warmth.','D.El.Ed (2 years) + CTET or Karnataka TET','2+exam years','Rs.20k-50k total','Rs.25k-50k/mo + pension',false],
+['Secondary School Teacher - Government',5,3,4,5,'Any','Teaching Classes 6 to 10 in subject specialisation at government schools.','Adolescent mentorship, subject teaching and exam preparation require human teachers.','BA or BSc + B.Ed + CTET or STET exam','4+1 yrs','Rs.20k-50k/yr B.Ed','Rs.30k-55k/mo + pension',false],
+['Physical Education Teacher',5,3,4,5,'Any','Government school PE teacher and sports instructor for school sports programmes.','Physical sports education requires human demonstration, coaching and safety management.','BPEd (3 yrs) + CTET or STET','3+exam years','Rs.15k-40k/yr','Rs.30k-55k/mo',false],
+['Special Education Teacher',4,4,4,5,'Any','Teaching children with disabilities, learning differences and special educational needs.','One-on-one human empathy and adaptive personalised teaching are entirely irreplaceable.','B.Ed Special Education + RCI registration','2 yrs','Rs.20k-50k/yr','Rs.20k-45k/mo',false],
+['Early Childhood and Montessori Educator',5,3,3,5,'Any','Teaching children below age 6 in playschools, anganwadis and Montessori settings.','Child attachment, sensory play and developmental support require human presence.','Montessori cert / ECE diploma / D.El.Ed','6 months-2 yrs','Rs.10k-40k total','Rs.15k-40k/mo',false],
+['College Lecturer',3,3,4,3,'Any','Teaching undergraduate students at degree colleges in subject specialisation.','Higher education mentorship and subject expertise remain human; AI as teaching assistant.','PG degree + NET or SET exam','5-7 yrs total','Rs.60k-1.5L/yr','Rs.30k-60k/mo',false],
+['University Professor',2,3,4,3,'Any','Research and teaching at university level with PhD and publication track record.','Academic research, mentorship and critical knowledge creation are human.','PhD + publications','8-12 yrs total','Rs.80k-3L/yr','Rs.50k-1.5L/mo',false],
+['EdTech Content Creator and Online Teacher',4,3,4,3,'Any','Creating online educational videos, courses and digital learning content.','Subject mastery and engaging delivery are human - AI tools assist production.','Degree + content creation skills','3+ yrs','Rs.20k-60k/yr','Rs.3-15 LPA',false],
+['Library Science',5,2,3,3,'Any','Managing library resources, information services and knowledge access.','Community information service is still human; routine cataloguing AI-assisted.','BLibISc or MLISc (2 yrs)','2-4 yrs','Rs.10k-30k/yr','Rs.20k-45k/mo',false],
+['Curriculum Design',3,3,4,3,'Any','Designing educational curricula, learning outcomes and assessment frameworks.','Pedagogical judgment, cultural context and learning science are human expertise.','Education degree + experience','5+ yrs','Rs.30k-80k/yr','Rs.4-12 LPA',false],
+['Rehabilitation and Special Needs Support',4,4,4,5,'Any','Supporting individuals with physical and developmental disabilities in daily function.','Hands-on rehabilitation, emotional support and adaptive assistance are irreplaceable.','BSW or BRCP + RCI registration','3-4 yrs','Rs.20k-50k/yr','Rs.20k-50k/mo',false]
+]},
+{id:'sci',name:'Pure Sciences and Research',icon:'\ud83d\udd2c',color:'#0891B2',bg:'#ECFEFF',desc:'Physics, chemistry, biology, biotechnology, space science, forensics and materials',careers:[
+['BSc and MSc Physics',3,3,3,4,'PCM','Theoretical and experimental physics research and applications.','Deep physics reasoning, complex experiments and theory building remain human.','State university entrance','3+2 yrs','Rs.10k-30k/yr','Rs.3-8 LPA higher with PhD',false],
+['BSc and MSc Chemistry',3,2,3,4,'PCM','Chemical science, laboratory research and materials synthesis.','Lab experimentation, synthesis and safety judgment require human expertise.','State university entrance','3+2 yrs','Rs.10k-30k/yr','Rs.3-8 LPA',false],
+['BSc and MSc Mathematics',3,3,4,4,'PCM','Pure and applied mathematics - research, statistics and mathematical modelling.','Abstract mathematical thinking and proof-building are irreplaceable human intellectual work.','State university entrance','3+2 yrs','Rs.10k-30k/yr','Rs.3-10 LPA',false],
+['Biotechnology',3,3,4,4,'PCB','Engineering biological systems for medical, agricultural and industrial applications.','Lab-based biological innovation and experimental design require human creativity.','JEE / state biotech entrance','4 yrs BTech','Rs.40k-1L/yr','Rs.4-15 LPA',false],
+['Microbiology',3,2,3,4,'PCB','Study of microorganisms and their medical, industrial and environmental applications.','Culture, isolation, microscopy and clinical microbiology require human expertise.','State BSc entrance','3 yrs','Rs.15k-50k/yr','Rs.3-8 LPA',false],
+['Biochemistry',3,2,3,4,'PCB','Chemical processes and molecules within living organisms.','Molecular mechanism research and enzyme characterisation are human-driven science.','State BSc entrance','3 yrs','Rs.15k-50k/yr','Rs.3-8 LPA',false],
+['Genetics and Genomics',3,3,4,4,'PCB','Study of genes, heredity, genome editing and genomic data interpretation.','Gene-editing decisions, ethical oversight and experimental design are human.','BSc or BTech Biotechnology','4 yrs','Rs.40k-1L/yr','Rs.4-15 LPA',false],
+['Environmental Science',4,3,3,4,'PCB','Study of ecosystems, pollution, climate systems and environmental management.','Field ecology, environmental impact auditing and policy advocacy are human.','BSc Environmental Science','3 yrs','Rs.15k-40k/yr','Rs.3-8 LPA',false],
+['Geology and Earth Science',3,2,4,4,'PCM','Study of rocks, minerals, earth history and geological mapping.','Field geology, resource mapping and earthquake assessment require human expertise.','BSc or BTech Geology','3-4 yrs','Rs.20k-60k/yr','Rs.4-15 LPA',false],
+['Meteorology and Atmospheric Science',3,2,4,4,'PCM','Study of weather systems, climate modelling and atmospheric phenomena.','Weather forecasting uses AI tools but human meteorologists interpret and verify outputs.','BSc or BTech + IMD recruitment','4+ yrs','Rs.30k-80k/yr','Rs.4-12 LPA',false],
+['Forensic Science',3,4,4,4,'PCB','Scientific analysis of evidence for criminal investigation and court testimony.','Evidence interpretation, crime scene analysis and court testimony remain human.','BSc Forensic + MSc or LLB','3-5 yrs','Rs.20k-60k/yr','Rs.3-10 LPA',false],
+['Astronomy and Astrophysics',2,3,3,5,'PCM','Study of stars, galaxies, cosmology and cosmic phenomena.','Theoretical physics and space exploration are irreplaceable human intellectual endeavours.','BSc + MSc + PhD','8+ yrs','Rs.40k-1.5L/yr','Rs.4-12 LPA',false],
+['Space Science - ISRO Track',2,3,4,5,'PCM','Research and engineering for India space exploration and satellite programme.','National strategic domain - fully government-protected and growing rapidly.','JEE / IIST Thiruvananthapuram / BARC','4 yrs + ISRO hiring','Rs.80k-2L/yr','Rs.40k-1L/mo',false],
+['Nanotechnology',2,3,4,4,'PCM','Engineering at the nanoscale for medicine, electronics and new material applications.','Nanofabrication experiments and material characterisation are frontier human science.','BTech or MSc Nanotechnology','4-6 yrs','Rs.60k-1.5L/yr','Rs.5-20 LPA',false],
+['Food Science and Technology',4,2,3,3,'PCB','Food processing, safety testing, product development and quality assurance.','Physical sensory testing, flavour formulation and quality judgment remain human.','BSc or BTech Food Technology','4 yrs','Rs.30k-80k/yr','Rs.3-10 LPA',false],
+['Materials Science and Engineering',2,2,4,4,'PCM','Study and development of metals, polymers, ceramics and composite materials.','Novel material discovery requires human scientific creativity and experimental design.','BTech + MSc or MTech Materials','4-6 yrs','Rs.60k-1.5L/yr','Rs.5-18 LPA',false],
+['Neuroscience',2,3,4,4,'PCB','Study of brain structure, neural circuits, behaviour and neurological disorders.','Brain-behaviour research and cognitive neuroscience are frontier human sciences.','BSc + MSc + PhD','8+ yrs total','Rs.50k-1.5L/yr','Rs.5-20 LPA',false],
+['Bioinformatics Research',2,3,4,4,'PCB','Computational analysis of biological sequence and structural data using algorithms.','Biological interpretation, model validation and hypothesis formation require human expertise.','BSc or BTech Bioinformatics + MSc','4-6 yrs','Rs.50k-1.5L/yr','Rs.5-15 LPA',false]
+]},
+{id:'psyc',name:'Psychology Therapy and Social Work',icon:'\ud83e\udde0',color:'#DB2777',bg:'#FDF2F8',desc:'Clinical psychology, counselling, art therapy, music therapy, dance therapy and social work',careers:[
+['Clinical Psychology',3,3,4,5,'Arts','Diagnosing and treating psychological disorders through evidence-based therapies.','Therapeutic relationship is irreplaceable - AI cannot provide empathy or safe therapeutic space.','BA or BSc Psychology + MA or MSc + RCI registration','5-6 yrs','Rs.20k-80k/yr','Rs.30k-1.5L/mo',false],
+['Counselling Psychology',4,4,4,5,'Arts','Individual, couple and group therapeutic counselling for mental health and wellbeing.','Human presence, empathic listening and relational healing are entirely irreplaceable.','BA Psychology + MA Counselling','5 yrs','Rs.20k-60k/yr','Rs.25k-1L/mo',false],
+['School and Educational Psychology',4,4,4,5,'Arts','Supporting students with learning difficulties, behaviour and social-emotional development.','School psychologist relationship with children and families is irreplaceable.','BA Psychology + MA + NCERT certification','5-6 yrs','Rs.20k-60k/yr','Rs.25k-60k/mo',false],
+['Art Therapy',3,5,4,5,'Arts','Using art-making as a therapeutic psychological modality for healing and expression.','Creative healing relationship between therapist and client is entirely irreplaceable by AI.','BA or BSc Psychology + Art Therapy PG','5-6 yrs','Rs.30k-1.5L/yr','Rs.25k-80k/mo',true],
+['Music Therapy',3,5,4,5,'Arts','Using music clinically for psychological healing, trauma and neurological rehabilitation.','Live musical therapeutic relationship and emotional attunement cannot be replaced by AI.','BA Music + Music Therapy PG (NAMT certified)','5-6 yrs','Rs.30k-1.5L/yr','Rs.25k-80k/mo',true],
+['Dance and Movement Therapy',3,5,4,5,'Arts','Using movement and dance for psychological and physical rehabilitation.','Embodied therapeutic movement and physical attunement are entirely irreplaceable.','BA Dance + Dance Movement Therapy PG','5-6 yrs','Rs.30k-1.5L/yr','Rs.25k-80k/mo',false],
+['Industrial Organisational Psychology',3,2,4,4,'Arts','Applying psychology to workplace productivity, wellbeing and organisational effectiveness.','Human organisational behaviour assessment and leadership coaching are human.','BA or MA Psychology IO specialisation','5 yrs','Rs.20k-80k/yr','Rs.4-15 LPA',false],
+['Sports Psychology',3,4,4,5,'Arts','Supporting athletes mental performance, motivation and psychological wellbeing.','Athlete trust, individual performance psychology and crisis support are human.','BA Psychology + Sports Psychology PG','5-6 yrs','Rs.30k-1L/yr','Rs.30k-1L/mo',false],
+['Child and Adolescent Psychology',4,4,4,5,'Arts','Assessing and supporting children developmental, emotional and behavioural needs.','The child-therapist bond and play therapy are irreplaceable by any technology.','BA Psychology + MA Child Psychology','5 yrs','Rs.20k-60k/yr','Rs.25k-70k/mo',false],
+['Social Work - BSW and MSW',4,3,3,5,'Any','Supporting marginalised communities, individuals in crisis and social welfare programs.','Community trust, social justice work and human advocacy are entirely irreplaceable.','BSW + MSW degrees','4 yrs total','Rs.10k-30k/yr','Rs.20k-60k/mo',false],
+['Neuropsychology',2,3,4,4,'PCB','Studying brain-behaviour relationships and providing cognitive rehabilitation.','Brain assessment interpretation and cognitive therapy planning are human specialisations.','BSc + MSc + PhD Psychology','8+ yrs','Rs.50k-1.5L/yr','Rs.5-20 LPA',false],
+['Community Development',4,3,3,5,'Any','Empowering communities through grassroots social and economic development programs.','Community organising, trust-building and local leadership are irreplaceable human skills.','BSW or any degree + NGO field experience','3+ yrs','Rs.10k-30k/yr','Rs.20k-50k/mo',false]
+]},
+{id:'lang',name:'Languages Literature and Humanities',icon:'\ud83d\udcd6',color:'#D97706',bg:'#FFFBEB',desc:'Indian and world languages, literature, translation, creative writing and humanities',careers:[
+['English Literature - BA and MA',4,3,3,3,'Arts','Study of English literature, literary criticism and cultural theory.','Critical literary analysis remains human; basic content writing is at AI risk.','BA English entrance','3+2 yrs','Rs.5k-20k/yr','Rs.2.5-8 LPA',false],
+['Kannada Literature - BA and MA',5,3,3,4,'Arts','Study of Kannada language, literature and cultural heritage.','Regional language scholarship and cultural preservation are irreplaceable human work.','BA Kannada entrance','3 yrs','Rs.5k-15k/yr','Rs.2.5-6 LPA',false],
+['Sanskrit - BA and MA',4,3,3,5,'Arts','Classical Sanskrit language, grammar, vedic texts and ancient Indian knowledge.','Ancient text interpretation and Sanskrit scholarship are entirely irreplaceable.','BA Sanskrit entrance','3 yrs','Rs.5k-15k/yr','Rs.2.5-6 LPA',false],
+['Hindi Literature - BA and MA',4,2,3,3,'Arts','Study of Hindi language, literature and Hindi creative traditions.','Hindi content market is large but AI entering; literature scholarship is safer.','BA Hindi entrance','3 yrs','Rs.5k-15k/yr','Rs.2.5-6 LPA',false],
+['French Language',3,3,4,3,'Any','French language proficiency for translation, diplomacy and international careers.','DELF and DALF certified interpretation and live teaching remain human skills.','BA French / Alliance Francaise courses','3 yrs + DELF cert','Rs.20k-60k/yr','Rs.3-10 LPA',false],
+['German Language',3,2,4,3,'Any','German language for automotive, engineering and European business careers.','German technical translation and Germany-India industrial sector roles are valued.','BA German / Goethe Institut courses','3 yrs + Goethe cert','Rs.20k-60k/yr','Rs.3-12 LPA',false],
+['Japanese Language',3,3,4,3,'Any','Japanese language for trade, anime industry and Japan-India business.','Japan-India business and cultural exchange corridor is growing.','BA Japanese / JLPT exam path','3 yrs + JLPT cert','Rs.20k-60k/yr','Rs.3-12 LPA',false],
+['Mandarin Chinese Language',3,2,5,3,'Any','Mandarin Chinese for global trade, business and diplomatic roles.','China-related business language skills are in high demand globally.','BA Chinese / HSK exam path','3 yrs + HSK cert','Rs.20k-60k/yr','Rs.4-15 LPA',false],
+['Arabic Language',3,2,4,3,'Any','Arabic language for Gulf employment, Islamic studies and diplomatic roles.','Gulf job market values Arabic-speaking Indians - strong demand exists.','BA Arabic / Arabic institutes','3 yrs','Rs.20k-50k/yr','Rs.3-12 LPA',false],
+['Spanish Language',3,3,4,3,'Any','Spanish for Latin American business, travel and global communication roles.','Spanish-speaking market is the world second-largest language group.','BA Spanish / Instituto Cervantes','3 yrs + DELE cert','Rs.20k-50k/yr','Rs.3-10 LPA',false],
+['Translation and Interpretation',4,3,4,2,'Any','Professional written translation and live interpretation between languages.','AI translation improving aggressively - certified court and conference interpretation is safer.','Language degree + translation certification','3-5 yrs','Rs.20k-60k/yr','Rs.3-12 LPA',false],
+['Linguistics',3,3,3,4,'Arts','Scientific study of language structure, phonology, syntax and language acquisition.','Language research and cognitive linguistics are human intellectual endeavours.','BA Linguistics + MA','5 yrs','Rs.15k-50k/yr','Rs.3-8 LPA',false],
+['Creative Writing',4,4,4,3,'Any','Writing literary fiction, poetry, scripts and long-form narrative non-fiction.','Authentic human storytelling remains valuable - AI floods generic content not literary work.','BA English + MFA or creative writing program','3-5 yrs','Rs.15k-50k/yr','Rs.2-10 LPA',false],
+['History - BA and MA',4,3,3,4,'Arts','Study of historical events, civilisations, colonial history and cultural change.','Historical interpretation, archival research and oral history are human scholarship.','BA or MA History entrance','3-5 yrs','Rs.5k-20k/yr','Rs.2.5-8 LPA',false],
+['Philosophy - BA and MA',4,3,3,4,'Arts','Study of knowledge, ethics, logic, metaphysics and philosophy of mind.','Philosophical reasoning, ethical argument and critical analysis are profoundly human.','BA or MA Philosophy entrance','3-5 yrs','Rs.5k-20k/yr','Rs.2.5-6 LPA',false],
+['Sociology Political Science Anthropology',4,2,3,3,'Arts','Social science analysis of human societies, institutions, power and culture.','Social research, fieldwork and policy analysis still require human judgment.','BA or MA Social Sciences entrance','3-5 yrs','Rs.5k-20k/yr','Rs.2.5-8 LPA',false]
+]},
+{id:'hosp',name:'Hospitality Tourism and Culinary Arts',icon:'\ud83c\udfe8',color:'#0F766E',bg:'#F0FDFA',desc:'Hotel management, tourism, culinary arts, aviation cabin crew and events',careers:[
+['Hotel Management',4,3,4,4,'Any','Managing hotel operations, front office, housekeeping and guest experience.','Physical hospitality and personalised guest experience are irreplaceable.','NCHMCT JEE / state HM entrance','3-4 yrs','Rs.30k-1L/yr','Rs.3-10 LPA',false],
+['Travel and Tourism Management',4,3,3,3,'Any','Planning travel itineraries and managing tourism products and packages.','Personalised travel advice and local expertise are still valued; booking is automated.','BBA Tourism / BHM','3 yrs','Rs.20k-60k/yr','Rs.2.5-8 LPA',false],
+['Culinary Arts and Professional Chef',4,4,4,5,'Any','Professional cooking, menu development and kitchen management for top restaurants.','Physical cooking craft, taste creativity and kitchen leadership are entirely irreplaceable.','Culinary institute / IHM / hotel management','2-4 yrs','Rs.30k-1L/yr','Rs.15k-3L/mo',false],
+['Food and Beverage Management',4,3,4,4,'Any','Managing restaurant and hotel food and beverage operations, costing and teams.','In-person hospitality, team leadership and guest experience management are human.','BHM / diploma','3-4 yrs','Rs.30k-1L/yr','Rs.3-12 LPA',false],
+['Airline Hospitality - Cabin Crew',4,3,4,5,'Any','In-flight safety, emergency management and passenger service for airlines.','In-flight safety judgment, emergency response and passenger care are irreplaceable.','Airline training (private) / IATA courses','6 months-1 yr','Rs.30k-80k total training','Rs.30k-80k/mo',false],
+['Event Management',4,4,4,4,'Any','Planning and executing weddings, corporate events, conferences and cultural events.','On-ground event execution, client experience and crisis management are irreplaceable.','BEM / event management degree','3 yrs','Rs.20k-60k/yr','Rs.3-15 LPA',false],
+['Eco-Tourism and Heritage Tourism',4,4,3,5,'Any','Guiding sustainable nature tourism and cultural heritage tourism experiences.','Authentic local knowledge, storytelling and wilderness experience are irreplaceable.','BHM + eco-tourism specialisation','3+ yrs','Rs.20k-60k/yr','Rs.20k-60k/mo',false],
+['Baking and Pastry Arts',4,4,3,5,'Any','Baking artisanal bread, cakes and pastry for hotels, restaurants and own bakery.','Artisanal baking craft, flavour creativity and physical skill are irreplaceable.','Culinary institute / short diploma','1-2 yrs','Rs.20k-60k total','Rs.15k-60k/mo',false],
+['Cruise Line Management',2,3,4,4,'Any','Operations and hospitality management aboard international cruise ships.','Sea-based hospitality and international operations experience.','BHM + maritime training','3+ yrs','Rs.30k-1L/yr','Rs.50k-2L/mo',false],
+['Spa and Wellness Management',3,3,3,4,'Any','Managing wellness centres, spa operations and wellness program delivery.','Human touch therapies and wellness experience management are irreplaceable.','BHM / wellness management cert','3+ yrs','Rs.20k-60k/yr','Rs.20k-60k/mo',false],
+['Heritage Tourism Specialist',4,4,3,5,'Any','Conducting expert tours of historical sites, temples and cultural destinations.','Local cultural knowledge, storytelling and relationships with communities are irreplaceable.','History or tourism degree + guide certification','3-5 yrs','Rs.20k-50k/yr','Rs.20k-50k/mo',false]
+]},
+{id:'agri',name:'Agriculture Food and Environment',icon:'\ud83c\udf3e',color:'#16A34A',bg:'#F0FDF4',desc:'Agricultural science, horticulture, food technology, environmental and nature careers',careers:[
+['BSc Agriculture',4,2,3,4,'PCB','Crop science, soil management, agronomy and agricultural production.','Farm management, soil health assessment and crop advisory require human expertise.','State agriculture university entrance','4 yrs','Rs.10k-30k/yr','Rs.3-8 LPA',false],
+['Horticulture',4,3,3,4,'PCB','Growing fruits, vegetables, flowers and ornamental plants commercially.','Plant cultivation, grafting and quality assessment are hands-on human skills.','BSc Horticulture entrance','4 yrs','Rs.10k-30k/yr','Rs.2.5-8 LPA',false],
+['Floriculture',4,4,3,4,'Any','Growing and marketing cut flowers, potted plants and decorative plants.','Floral design, growing timing and market relationships require human artistry.','Diploma / BSc Horticulture','2-4 yrs','Rs.10k-25k/yr','Rs.15k-40k/mo',false],
+['Food Technology',4,2,3,3,'PCB','Processing, preserving, packaging and quality testing of food products at scale.','Physical sensory testing, formulation and quality control remain human activities.','BTech or BSc Food Technology','4 yrs','Rs.30k-80k/yr','Rs.3-10 LPA',false],
+['Fisheries Science',3,2,3,4,'PCB','Marine and freshwater fisheries management, aquaculture and fish breeding.','Fish farm management, marine biology fieldwork and aquaculture are human roles.','BSc Fisheries entrance','4 yrs','Rs.15k-40k/yr','Rs.2.5-8 LPA',false],
+['Forestry',3,3,3,4,'PCB','Forest management, conservation, timber science and wildlife habitat protection.','Forest patrol, tree inventory and ecosystem management require physical human presence.','BSc Forestry','4 yrs','Rs.15k-40k/yr','Rs.3-8 LPA',false],
+['Wildlife Management and Conservation',3,3,3,5,'PCB','Conserving endangered species, managing wildlife corridors and natural habitats.','Wildlife monitoring, tagging, habitat assessment and community engagement are human.','BSc Wildlife / WLSI course','4+ yrs','Rs.15k-40k/yr','Rs.2.5-8 LPA',false],
+['Environmental Management',4,3,3,4,'Any','Monitoring environmental quality, conducting audits and implementing green standards.','Environmental auditing, field assessment and stakeholder engagement are human.','BSc Environmental Science / MBA environment','3-5 yrs','Rs.15k-40k/yr','Rs.3-8 LPA',false],
+['Climate and Sustainability Consulting',3,3,4,4,'Any','Advising organisations on ESG strategy, climate risk and sustainability roadmaps.','Strategic sustainability planning and stakeholder negotiation require human insight.','Any science + sustainability cert','3-5 yrs','Rs.30k-1L/yr','Rs.4-15 LPA',false],
+['Sericulture - Silk Farming Karnataka',5,3,3,4,'Any','Silkworm cultivation, silk production and reeling - a Karnataka-specific tradition.','Physical silk farming craftsmanship has strong Karnataka government support and market.','Diploma / BSc Sericulture','2-4 yrs','Rs.5k-20k/yr','Rs.15k-40k/mo',false],
+['Organic Farming and Agripreneurship',4,3,3,4,'Any','Sustainable organic farm management, direct market sales and agri-entrepreneurship.','Soil health decisions, customer relationships and farm brand building are human.','BSc Agriculture + short organic farming courses','3-5 yrs','Rs.10k-30k/yr','Rs.20k-60k/mo',false],
+['Dairy Technology',4,2,3,3,'PCB','Processing and managing dairy products, plant operations and quality systems.','Dairy plant quality management and product development require human oversight.','BSc Dairy Technology','4 yrs','Rs.15k-40k/yr','Rs.2.5-8 LPA',false]
+]},
+{id:'sprt',name:'Sports Fitness and Wellness',icon:'\ud83c\udfc3',color:'#0369A1',bg:'#F0F9FF',desc:'Sports coaching, sports science, yoga, personal training and wellness careers',careers:[
+['Physical Education - BPEd',5,3,4,5,'Any','Teaching physical education and sports in government or private schools.','Physical sports education requires human demonstration, safety management and motivation.','BPEd entrance exam','3 yrs','Rs.15k-40k/yr','Rs.25k-50k/mo',false],
+['Sports Coaching - NIS and SAI',4,3,3,5,'Any','Coaching athletes in specific sports disciplines at club, state and national levels.','Athlete motivation, technique correction and game strategy are irreplaceable human skills.','NIS diploma / SAI coaching cert','1-3 yrs','Rs.20k-60k total','Rs.20k-80k/mo',false],
+['Sports Science',3,3,4,4,'PCB','Biomechanics, exercise physiology and performance optimisation for athletes.','Performance science integrates AI tools but human coaches interpret and apply findings.','BSc Sports Science','3-4 yrs','Rs.30k-80k/yr','Rs.3-12 LPA',false],
+['Sports Management',3,3,4,4,'Any','Managing sports teams, athlete commercial careers, events and sports businesses.','Athlete relationships, deal-making and sports business management are irreplaceable.','MBA Sports / BBA + sports experience','3-5 yrs','Rs.50k-1.5L/yr','Rs.4-15 LPA',false],
+['Sports Nutrition',4,3,3,4,'PCB','Designing nutrition programs for athletes and performance optimisation.','Individualised athlete nutrition counselling and relationship are human skills.','BSc Nutrition + sports nutrition cert','4+ yrs','Rs.30k-70k/yr','Rs.25k-80k/mo',false],
+['Sports Psychology',3,4,4,5,'Arts','Mental performance coaching and psychological support for athletes.','Athlete mental health support and performance psychology are irreplaceable.','BA or MA Psychology + sports psychology cert','5-6 yrs','Rs.30k-1L/yr','Rs.30k-1L/mo',false],
+['Yoga Instruction - 200hr YTC',4,3,4,5,'Any','Teaching yoga practice, pranayama and meditation to students locally and online.','Embodied yoga teaching, live adjustment and spiritual guidance are irreplaceable.','Yoga Alliance 200-hr TTC (Mysore Rs.25-40k)','3-6 months cert','Rs.25k-60k total','Rs.25k-1.5L/mo (international online)',false],
+['Personal Training and Fitness Coaching',4,3,3,5,'Any','One-on-one fitness coaching, strength training and lifestyle transformation.','Physical demonstration, real-time form correction and motivation are irreplaceable.','ACSM / NSCA / ACE certification','3-6 months','Rs.10k-30k cert','Rs.15k-50k/mo',false],
+['Swimming Instruction',4,2,3,5,'Any','Teaching swimming technique, safety and competitive swimming.','Physical safety in water and swimming technique correction require human instructor.','SAI / state swimming federation cert','3-6 months','Rs.5k-15k cert','Rs.15k-40k/mo',false],
+['Martial Arts Instruction',4,2,3,5,'Any','Teaching martial arts disciplines - Karate, Taekwondo, Judo and self-defence.','Physical combat instruction and graded examination require human teachers.','Dan certification in the art','Years of training','Minimal','Rs.15k-50k/mo',false],
+['Wellness and Life Coaching',4,3,3,4,'Any','Holistic lifestyle coaching for health, mindset and personal development.','Human accountability relationship and personalised guidance are valued in wellness.','ICF certification / wellness coaching degree','6 months-2 yrs','Rs.20k-50k cert','Rs.20k-80k/mo',false],
+['Spa Therapy and Massage',3,3,3,4,'Any','Providing therapeutic massage, aromatherapy and body treatment services.','Physical touch therapies and client relationship are entirely human services.','Diploma / cert','6 months-1 yr','Rs.15k-40k total','Rs.15k-50k/mo',false]
+]},
+{id:'tech2',name:'Emerging and Future Tech Careers',icon:'\ud83e\udd16',color:'#9333EA',bg:'#FAF5FF',desc:'AI engineering, data science, AR/VR, drones, HealthTech and future-facing digital roles',careers:[
+['AI and ML Engineer',3,3,5,4,'PCM','Building, training and deploying machine learning models for commercial applications.','Engineers who build AI systems direct the technology - they are safe, not displaced.','BTech CS + AI specialisation','4+ yrs','Rs.1-2L/yr','Rs.8-50 LPA',false],
+['Data Scientist',3,3,5,4,'PCM','Extracting predictive insights from large datasets using ML and statistical methods.','Domain expertise + statistical judgment + business storytelling = AI-proof combination.','BTech or BSc + Data Science PG','4-6 yrs','Rs.1-3L/yr','Rs.8-40 LPA',false],
+['Prompt Engineering and AI Product Management',4,3,5,3,'Any','Designing AI prompts, evaluating AI systems and managing AI product development.','Emerging role; human judgment in AI evaluation and product strategy is irreplaceable.','Any degree + AI knowledge + cert','1-2 yrs','Rs.10k-50k courses','Rs.6-25 LPA',false],
+['AR and VR Designer and Developer',3,4,5,4,'Any','Creating immersive augmented and virtual reality experiences for enterprise and consumer.','Spatial design, interaction design and immersive narrative are human creative skills.','Design or CS degree + specialisation','3-4 yrs','Rs.80k-2L/yr','Rs.6-30 LPA',false],
+['Drone Technology Specialist',3,3,4,4,'PCM','Drone operation, programming, maintenance and commercial application development.','Physical drone deployment, safety management and application design are human.','BTech + drone pilot certification','2-4 yrs','Rs.30k-1L/yr','Rs.4-15 LPA',false],
+['Robotics Engineer',2,3,5,4,'PCM','Designing, programming and deploying autonomous robotic systems for industry.','Robotics engineers create and direct the automation - on the safe side of the equation.','BTech + robotics specialisation','4 yrs','Rs.1-2L/yr','Rs.8-30 LPA',false],
+['Space Technology - ISRO or Private',2,3,5,5,'PCM','Research and engineering for satellites, launch vehicles and space exploration.','National strategic domain + growing private space sector - fully protected and exciting.','JEE + IIST or BARC or ISRO campus hiring','4 yrs + ISRO hiring','Rs.80k-2L/yr','Rs.40k-1L/mo',false],
+['Cybersecurity Analyst',3,3,5,4,'PCM','Protecting digital systems, detecting threats and responding to cyber incidents.','AI increases cyber threats - human defenders with hacker mindset become more valuable.','BTech / CEH / CISSP / CompTIA certs','3-5 yrs','Rs.60k-1.5L/yr','Rs.6-30 LPA',false],
+['Digital Health and HealthTech',3,3,5,4,'Any','Building technology platforms for healthcare delivery, patient engagement and diagnostics.','Health technology requires clinical domain knowledge + technical skill - safe combination.','Any degree + health knowledge + tech','3-5 yrs','Rs.50k-1.5L/yr','Rs.6-25 LPA',false],
+['Sustainability Consultant',3,3,4,4,'Any','Advising businesses on ESG compliance, carbon footprint and sustainability strategy.','Stakeholder negotiation, regulatory interpretation and green strategy are human.','Any degree + sustainability certification','3-5 yrs','Rs.30k-1L/yr','Rs.4-15 LPA',false],
+['Carbon Credit and ESG Analyst',3,2,4,4,'Any','Evaluating carbon offset projects, ESG metrics and green finance instruments.','Field verification of carbon projects and regulatory judgment are human.','Finance or science + ESG certification','3-5 yrs','Rs.30k-80k/yr','Rs.4-12 LPA',false],
+['UX Researcher',3,4,5,4,'Any','Conducting human behaviour research to generate user insights for product teams.','Qualitative research, empathy-based interviews and human psychology insight are irreplaceable.','Psychology or design degree + UXR training','3-5 yrs','Rs.50k-2L/yr','Rs.6-25 LPA',false],
+['EdTech and Learning Experience Designer',4,3,4,3,'Any','Designing interactive digital learning experiences, simulations and online courses.','Pedagogical creativity, instructional design and learner empathy are human expertise.','Design or education degree + instructional design cert','3-5 yrs','Rs.40k-1L/yr','Rs.4-15 LPA',false],
+['NFT and Web3 Creator',3,4,3,2,'Any','Creating and selling digital art, collectibles and assets on blockchain platforms.','Highly volatile market; authentic creative identity is the only sustainable moat here.','Self-taught / online courses','Self-paced','Minimal','Rs.0 to crores (extremely variable)',false],
+['Quantum Computing Research',1,2,5,5,'PCM','Research into quantum algorithms, quantum hardware and quantum information theory.','At the frontier of human physics - cannot be replaced by classical AI systems.','IIT or IISc Physics or CS PhD track','8+ yrs','Rs.80k-2L/yr','Rs.8-40 LPA research',false]
+]},
+{id:'cult',name:'Cultural Heritage and Humanities',icon:'\ud83c\udfdb\ufe0f',color:'#B45309',bg:'#FFFBEB',desc:'Museum curation, art conservation, archaeology, Indology and cultural heritage management',careers:[
+['Museum Curation and Management',3,4,3,5,'Arts','Managing and interpreting art and artefact collections in museums and galleries.','Physical object expertise, collection interpretation and curatorial vision are human.','History or Art History degree + museum studies PG','4+2 yrs','Rs.30k-1L/yr','Rs.3-8 LPA',false],
+['Art Conservation and Restoration',2,4,3,5,'Arts','Physically restoring and conserving paintings, sculptures and cultural artefacts.','Manual restoration of priceless works requires irreplaceable human hands and expertise.','BFA + specialised conservation PG (NCA or NRLC)','4+2 yrs','Rs.50k-1.5L/yr','Rs.3-10 LPA',false],
+['Archaeology',2,3,3,5,'Arts','Excavating, documenting and interpreting ancient material culture and civilisations.','Physical fieldwork, excavation and artefact interpretation are human scholarly activities.','BA or MA Archaeology + ASI field training','5+ yrs','Rs.20k-60k/yr','Rs.2.5-8 LPA',false],
+['Indology and Sanskrit Studies',3,3,3,5,'Arts','Scholarly study of ancient Indian texts, philosophy, religion and civilisational history.','Ancient text interpretation and Sanskrit scholarship are irreplaceable human expertise.','BA Sanskrit or Indology + MA or PhD','5-8 yrs','Rs.10k-30k/yr','Rs.2.5-6 LPA',false],
+['Cultural Heritage Management',3,4,3,5,'Arts','Managing the preservation and promotion of cultural sites, traditions and intangible heritage.','Heritage site stewardship and community trust relationships are human responsibilities.','History + heritage management certification','4-6 yrs','Rs.30k-1L/yr','Rs.3-8 LPA',false],
+['Craft Revival and Documentation',4,4,3,5,'Any','Documenting, reviving and commercialising traditional crafts and indigenous folk arts.','Artisan relationships, craft documentation and market-building are human-led activities.','Design or arts degree + fieldwork','3-5 yrs','Rs.20k-60k/yr','Rs.2-6 LPA',false],
+['Cultural Policy and Administration',3,3,4,5,'Any','Shaping arts policy, administering cultural institutions and managing government arts bodies.','Policy judgment, institutional leadership and cultural community building are human.','Arts admin degree or MBA or IAS route','4-8 yrs','Rs.40k-1L/yr','Rs.4-12 LPA',false],
+['Art History Academic',3,4,3,4,'Arts','Scholarly study, teaching and writing on art history and visual culture.','Art historical interpretation, connoisseurship and archival research are human scholarship.','BA + MA Art History','5 yrs','Rs.15k-50k/yr','Rs.3-8 LPA',false],
+['Film Preservation and Archiving',3,3,3,5,'Any','Preserving, restoring and cataloguing historical films and audiovisual media.','Physical film restoration and archival curation require human expertise.','Film school or library science + specialisation','4+ yrs','Rs.30k-80k/yr','Rs.3-8 LPA',false],
+['Numismatics and Epigraphy',2,3,2,5,'Arts','Study of ancient coins, inscriptions and epigraphic records for historical research.','Highly specialised physical artefact expertise - entirely irreplaceable.','History or Archaeology + specialisation','5+ yrs','Rs.20k-60k/yr','Rs.2-6 LPA',false]
+]},
+{id:'avia',name:'Aviation Logistics and Transport',icon:'\u2708\ufe0f',color:'#1D4ED8',bg:'#EFF6FF',desc:'Commercial aviation, shipping, maritime, logistics, railways and transport management',careers:[
+['Commercial Pilot - CPL',2,3,5,4,'PCM','Flying commercial passenger and cargo aircraft on domestic and international routes.','Pilot-in-command decision authority remains human; autonomous commercial flight is decades away.','CPL from DGCA-approved flying academy','2-4 yrs training','Rs.40L-1.5Cr total training (expensive)','Rs.1.5-8L/mo',false],
+['Air Traffic Controller',3,2,5,4,'PCM','Managing safe aircraft movement in airspace and at airports.','Real-time airspace safety decisions remain human - AI is advisory only by aviation law.','DGCA / AAI ATC entrance exam','3-4 yrs','Rs.50k-1L/yr training','Rs.60k-1.5L/mo',false],
+['Aviation Management',3,2,4,4,'Any','Managing airline operations, airport operations and aviation business strategy.','Airline operations management, safety culture and regulatory compliance are human.','BBA Aviation / MBA Aviation','3-5 yrs','Rs.50k-1.5L/yr','Rs.5-20 LPA',false],
+['Merchant Navy - Marine Engineering',2,2,5,4,'PCM','Engineering ship machinery systems on international cargo and tanker voyages.','At-sea mechanical engineering decisions and emergency response require human presence.','IMU CET / approved marine engineering college','4 yrs','Rs.1.5-4L/yr','Rs.80k-5L/mo',false],
+['Port and Logistics Management',4,2,4,3,'Any','Managing port operations, cargo handling and supply chain logistics networks.','Physical port operations management still human; AI optimises routing and scheduling.','BBA Logistics / MBA','3-5 yrs','Rs.40k-1L/yr','Rs.4-15 LPA',false],
+['Supply Chain Analytics',3,2,5,4,'PCM','Using data to optimise supply chains, demand forecasting and inventory management.','Strategic supply chain decisions and vendor relationship management remain human.','MBA / BTech + analytics specialisation','4-5 yrs','Rs.60k-1.5L/yr','Rs.6-25 LPA',false],
+['Railway Engineering - IRMS',4,2,4,4,'PCM','Government railway technical and civil engineering roles across Indian Railways.','Physical railway infrastructure maintenance and safety management are protected.','GATE + IRMS exam / JE exam','4+1 yrs','Rs.1-1.5L/yr','Rs.40k-80k/mo',false],
+['Automotive Design',3,3,4,3,'PCM','Designing car bodies, vehicle interiors and automotive aesthetics for manufacturers.','Creative vehicle design remains human; AI generates iterations but direction is human.','NID / NATA / design degree','4 yrs','Rs.80k-2L/yr','Rs.5-20 LPA',false]
+]}
+];
+
+// ── HELPERS ───────────────────────────────────────────────────────────────────
+function saveState(){
+  localStorage.setItem('cg-favs',JSON.stringify(STATE.favs));
+  localStorage.setItem('cg-notes',JSON.stringify(STATE.notes));
+  localStorage.setItem('cg-cmp',JSON.stringify(STATE.cmp));
+  localStorage.setItem('cg-decisions',JSON.stringify(STATE.decisions));
+  localStorage.setItem('cg-ranks',JSON.stringify(STATE.ranks));
+}
+function updateFavCount(){var n=STATE.favs.length;document.getElementById('fav-ct-sb').textContent=n;document.getElementById('fav-count-ft').textContent=n;}
+function updateDecisionCounts(){
+  var sl=Object.values(STATE.decisions).filter(function(d){return d.status==='sl';}).length;
+  var rj=Object.values(STATE.decisions).filter(function(d){return d.status==='rj';}).length;
+  var total=FAMILIES.reduce(function(a,f){return a+f.careers.length;},0);
+  document.getElementById('hdr-sl-ct').textContent=sl;
+  document.getElementById('hdr-rj-ct').textContent=rj;
+  document.getElementById('hdr-nd-ct').textContent=total-sl-rj;
+  var slSb=document.getElementById('sb-sl-ct');if(slSb)slSb.textContent=sl;
+  var rjSb=document.getElementById('sb-rj-ct');if(rjSb)rjSb.textContent=rj;
+}
+function key(famId,i){return famId+'::'+i;}
+function fromKey(k){var p=k.split('::');var fam=FAMILIES.find(function(f){return f.id===p[0];});return{fam:fam,c:fam?fam.careers[parseInt(p[1])]:null};}
+function SCl(s){return {PCM:'sP',PCB:'sB',Arts:'sA',Com:'sC',Any:'sN'}[s]||'sN';}
+function dots(n,cls){return Array.from({length:5},function(_,j){return '<div class="d'+(j<n?' '+cls:'')+'"></div>';}).join('');}
+function bars(f,i,e,a){return '<div class="mbars"><div class="mb"><div class="mbl">F</div><div class="mbd">'+dots(f,'f')+'</div></div><div class="mb"><div class="mbl">I</div><div class="mbd">'+dots(i,'i')+'</div></div><div class="mb"><div class="mbl">E</div><div class="mbd">'+dots(e,'e')+'</div></div><div class="mb"><div class="mbl">AI</div><div class="mbd">'+dots(a,'a')+'</div></div></div>';}
+function ailbl(a){return '<span class="aip '+AI_CLS[a]+'">'+AI_LBL[a]+'</span>';}
+
+// ── INIT ──────────────────────────────────────────────────────────────────────
+var TOTAL=FAMILIES.reduce(function(a,f){return a+f.careers.length;},0);
+document.getElementById('total-ct').textContent=TOTAL;
+
+// ── SIDEBAR ───────────────────────────────────────────────────────────────────
+function buildSidebar(){
+  var nav=document.getElementById('fam-nav');
+  nav.querySelectorAll('.fnd').forEach(function(el){el.remove();});
+  FAMILIES.forEach(function(f){
+    var d=document.createElement('div');
+    d.className='fn-item fnd'+(STATE.activeFamily===f.id?' active':'');
+    d.dataset.id=f.id;
+    d.innerHTML='<div class="fn-dot" style="background:'+f.color+'"></div><div class="fn-name">'+f.name+'</div><div class="fn-ct">'+f.careers.length+'</div>';
+    d.onclick=function(){go(f.id);};
+    nav.appendChild(d);
+  });
+  nav.querySelector('[data-id="__all"]').onclick=function(){go('__all');};
+}
+function setSBActive(id){document.querySelectorAll('.fn-item').forEach(function(el){el.classList.toggle('active',el.dataset.id===id);});}
+
+// ── VIEW CONTROL ──────────────────────────────────────────────────────────────
+function setFH(icon,name,desc,ct){
+  document.getElementById('fh-icon').innerHTML=icon;
+  document.getElementById('fh-name').textContent=name;
+  document.getElementById('fh-desc').textContent=desc;
+  document.getElementById('fh-ct').textContent=ct;
+}
+function showView(v){
+  STATE.view=v;
+  ['all-view','cl','fav-view','cmp-view','sl-view','rj-view'].forEach(function(id){document.getElementById(id).style.display='none';});
+  document.getElementById('fh').style.display='none';
+  document.getElementById('lgd').style.display='none';
+  if(v==='all'){
+    document.getElementById('all-view').style.display='block';
+    document.getElementById('fh').style.display='flex';
+    setFH('&#128506;','All 28 career families - click any card to explore',''+TOTAL+' total careers across 28 families',''+TOTAL+' careers');
+    STATE.activeFamily='__all';setSBActive('__all');
+    renderAllFamilies();
+  }else if(v==='careers'){
+    document.getElementById('cl').style.display='block';
+    document.getElementById('fh').style.display='flex';
+    document.getElementById('lgd').style.display='flex';
+    renderCareers();updateFamHdr();
+  }else if(v==='fav'){
+    document.getElementById('fav-view').style.display='block';
+    renderFavs();
+  }else if(v==='cmp'){
+    document.getElementById('cmp-view').style.display='block';
+    renderCmp();
+  }else if(v==='sl'){
+    document.getElementById('sl-view').style.display='block';
+    renderShortlist();
+  }else if(v==='rj'){
+    document.getElementById('rj-view').style.display='block';
+    renderRejected();
+  }else if(v==='search'){
+    document.getElementById('cl').style.display='block';
+    document.getElementById('fh').style.display='flex';
+    document.getElementById('lgd').style.display='flex';
+    renderSearch();
+  }
+}
+function go(id){
+  STATE.activeFamily=id;setSBActive(id);
+  closeSidebar();
+  if(id==='__all')showView('all');else showView('careers');
+}
+function updateFamHdr(){
+  var fam=FAMILIES.find(function(f){return f.id===STATE.activeFamily;});
+  if(!fam)return;
+  var fil=doFilter(fam.careers);
+  setFH(fam.icon,fam.name,fam.desc,fil.length+' of '+fam.careers.length+' careers');
+}
+
+// ── FILTER ────────────────────────────────────────────────────────────────────
+function doFilter(careers){
+  return careers.filter(function(c){
+    var q=STATE.search.toLowerCase();
+    var ms=!q||c[0].toLowerCase().includes(q)||c[DESC].toLowerCase().includes(q)||c[ENTRANCE].toLowerCase().includes(q)||c[STREAM].toLowerCase().includes(q);
+    var mst=STATE.streamFilter==='all'||c[STREAM]===STATE.streamFilter;
+    var ma=STATE.aiFilter==='all'||(STATE.aiFilter==='12'?c[A]<=2:c[A]==STATE.aiFilter);
+    var mt=!STATE.topOnly||c[TOP]===true;
+    return ms&&mst&&ma&&mt;
+  });
+}
+
+// ── CARD HTML ─────────────────────────────────────────────────────────────────
+function cardHTML(c,k,famLbl){
+  var isFav=STATE.favs.includes(k);
+  var isOpen=!!STATE.openCards[k];
+  var isTop=c[TOP]===true;
+  var inCmp=STATE.cmp.includes(k);
+  var note=STATE.notes[k]||'';
+  var dec=STATE.decisions[k]||{status:null,comment:''};
+  var isSl=dec.status==='sl', isRj=dec.status==='rj';
+  var rankNum=isSl?STATE.ranks.indexOf(k)+1:0;
+  var extra=famLbl?'<span style="font-size:10px;color:#94A3B8;font-weight:400"> \u00b7 '+famLbl+'</span>':'';
+  var topSpan=isTop?'<span class="top-star"> \u2605 Top pick</span>':'';
+  var decPill=isSl?'<span class="dec-status-pill dsp-sl">\u2713 Shortlisted'+(rankNum?' #'+rankNum:'')+'</span>':
+               isRj?'<span class="dec-status-pill dsp-rj">\u2717 Rejected</span>':'';
+  return '<div class="cc'+(isFav?' fav':'')+(isOpen?' open':'')+(isTop?' top-pick':'')+(isSl?' sl-card':'')+(isRj?' rj-card':'')+'" id="cc-'+k+'">'+
+    '<div class="c-row" onclick="toggle(\''+k+'\')">'+
+    '<div class="c-name">'+c[0]+extra+topSpan+'</div>'+
+    decPill+
+    '<span class="sbadge '+SCl(c[STREAM])+'">'+c[STREAM]+'</span>'+
+    bars(c[F],c[I],c[E],c[A])+
+    ailbl(c[A])+
+    '<button class="fvb'+(isFav?' on':'')+'" onclick="event.stopPropagation();fav(\''+k+'\')">\u2605</button>'+
+    '<span class="xi">\u25be</span>'+
+    '</div>'+
+    '<div class="dec-row">'+
+    '<span class="dec-lbl">Decision:</span>'+
+    '<button class="dec-btn sl'+(isSl?' on':'')+'" onclick="setDecision(\''+k+'\',\'sl\')">\u2713 Shortlist'+(rankNum?' (#'+rankNum+')':'')+'</button>'+
+    '<button class="dec-btn rj'+(isRj?' on':'')+'" onclick="setDecision(\''+k+'\',\'rj\')">\u2717 Reject</button>'+
+    (isSl||isRj?'<button class="dec-btn" onclick="setDecision(\''+k+'\',null)" style="font-size:10px;color:var(--tt)">\u21ba Clear</button>':'')+
+    '<input class="dec-comment" id="dcmt-'+k+'" type="text" value="'+((dec.comment||'').replace(/"/g,'&quot;'))+'" placeholder="Reason / comment..." onchange="saveDecComment(\''+k+'\')">'+
+    (isSl?'<span class="rank-badge">Rank #'+rankNum+'</span>':'')+'</div>'+
+    '<div class="cd">'+
+    '<div class="cd-desc">'+c[DESC]+'</div>'+
+    '<div class="cd-grid">'+
+    '<div class="cf"><div class="cfl">Stream</div><div class="cfv">'+c[STREAM]+'</div></div>'+
+    '<div class="cf"><div class="cfl">Entrance exam</div><div class="cfv">'+c[ENTRANCE]+'</div></div>'+
+    '<div class="cf"><div class="cfl">Duration</div><div class="cfv">'+c[DURATION]+'</div></div>'+
+    '<div class="cf"><div class="cfl">Cost &amp; financial aid</div><div class="cfv">'+c[COST]+'</div></div>'+
+    '<div class="cf"><div class="cfl">Earning potential</div><div class="cfv">'+c[EARN]+'</div></div>'+
+    '<div class="cf"><div class="cfl">AI safety score</div><div class="cfv">'+ailbl(c[A])+' ('+c[A]+'/5)</div></div>'+
+    '</div>'+
+    '<div class="ai-box"><div class="ai-lbl">\ud83e\udd16 AI impact - next 6-8 years</div><div class="ai-txt">'+c[AINOTE]+'</div></div>'+
+    '<div class="note-lbl">\ud83d\udcdd Your notes on this career</div>'+
+    '<textarea class="note-ta" id="note-'+k+'" placeholder="Write your assessment, questions, action items..." onchange="saveNote(\''+k+'\')">'+note+'</textarea>'+
+    '<div class="cd-acts">'+
+    '<button class="btn-sm btn-fav2'+(isFav?' on':'')+'" onclick="fav(\''+k+'\')"> \u2605 '+(isFav?'Starred':'Star this')+'</button>'+
+    '<button class="btn-sm btn-cmp'+(inCmp?' on':'')+'" onclick="addCmp(\''+k+'\')"> \u2696 '+(inCmp?'In compare':'Add to compare')+'</button>'+
+    '<button class="btn-sm" onclick="window.print()">\ud83d\udda8 Print</button>'+
+    '</div></div></div>';
+}
+
+// ── RENDERS ───────────────────────────────────────────────────────────────────
+function renderAllFamilies(){
+  var grid=document.getElementById('all-grid');
+  grid.innerHTML=FAMILIES.map(function(f){
+    var fc=f.careers.filter(function(_,i){return STATE.favs.includes(key(f.id,i));}).length;
+    var tc=f.careers.filter(function(c){return c[TOP]===true;}).length;
+    return '<div class="afc" onclick="go(\''+f.id+'\')">'+
+      '<div class="afc-top"><div class="afc-icon">'+f.icon+'</div><div class="afc-name">'+f.name+'</div></div>'+
+      '<div class="afc-desc">'+f.desc+'</div>'+
+      '<div class="afc-ft"><div class="afc-ct" style="background:'+f.color+'">'+f.careers.length+' careers'+(fc?' \u2b50'+fc:'')+(tc?' \u2605'+tc:'')+' </div>'+
+      '<div class="afc-strip"><div class="afc-s" style="background:#2563EB"></div><div class="afc-s" style="background:#D97706"></div><div class="afc-s" style="background:#16A34A"></div><div class="afc-s" style="background:#7C3AED"></div></div></div></div>';
+  }).join('');
+}
+
+function renderCareers(){
+  var fam=FAMILIES.find(function(f){return f.id===STATE.activeFamily;});
+  if(!fam)return;
+  var fil=doFilter(fam.careers);
+  document.getElementById('scount').textContent=STATE.search?fil.length+' results':'';
+  document.getElementById('fh-ct').textContent=fil.length+' of '+fam.careers.length+' careers';
+  var cl=document.getElementById('cl');
+  if(!fil.length){cl.innerHTML='<div class="empty"><div>No careers match your filters</div><div style="font-size:11px">Try clearing filters or broadening your search</div></div>';return;}
+  cl.innerHTML=fil.map(function(c){var i=fam.careers.indexOf(c);return cardHTML(c,key(fam.id,i),null);}).join('');
+}
+
+function renderSearch(){
+  var results=[];
+  FAMILIES.forEach(function(f){
+    doFilter(f.careers).forEach(function(c){results.push({c:c,fam:f,k:key(f.id,f.careers.indexOf(c))});});
+  });
+  document.getElementById('scount').textContent=results.length+' results';
+  document.getElementById('fh-ct').textContent=results.length+' matches';
+  var cl=document.getElementById('cl');
+  if(!results.length){cl.innerHTML='<div class="empty">No careers match your search</div>';return;}
+  cl.innerHTML=results.map(function(r){return cardHTML(r.c,r.k,r.fam.name);}).join('');
+}
+
+function renderFavs(){
+  var el=document.getElementById('fav-content');
+  if(!STATE.favs.length){el.innerHTML='<div class="fav-empty">\u2b50 No starred careers yet.<br><br>Click the \u2605 button on any career card to star it for easy review here.</div>';return;}
+  var items=STATE.favs.map(function(k){var r=fromKey(k);return r.fam&&r.c?{k:k,fam:r.fam,c:r.c}:null;}).filter(Boolean);
+  el.innerHTML='<div class="fav-grid">'+items.map(function(x){
+    var c=x.c,fam=x.fam,k=x.k,note=STATE.notes[k]||'';
+    return '<div class="fav-card">'+
+      '<div class="fav-card-name">'+(c[TOP]===true?'\u2605 ':'')+c[0]+'</div>'+
+      '<div class="fav-card-fam">'+fam.icon+' '+fam.name+' \u00b7 '+c[STREAM]+' stream</div>'+
+      '<div style="display:flex;gap:8px;margin-bottom:7px">'+bars(c[F],c[I],c[E],c[A])+ailbl(c[A])+'</div>'+
+      '<div style="font-size:11px;color:#6B7280;line-height:1.5;margin-bottom:6px">'+c[DESC]+'</div>'+
+      '<div style="font-size:11px;color:#374151;line-height:1.8"><strong>Entrance:</strong> '+c[ENTRANCE]+'<br><strong>Duration:</strong> '+c[DURATION]+'<br><strong>Cost:</strong> '+c[COST]+'<br><strong>Earning:</strong> '+c[EARN]+'</div>'+
+      '<div class="ai-box" style="margin-top:8px"><div class="ai-lbl">AI impact</div><div class="ai-txt">'+c[AINOTE]+'</div></div>'+
+      (note?'<div class="fav-card-note">\ud83d\udcdd '+note+'</div>':'')+
+      '<div class="fav-card-acts">'+
+      '<button class="btn-sm btn-fav2 on" onclick="fav(\''+k+'\');renderFavs();updateFavCount()">\u2605 Remove</button>'+
+      '<button class="btn-sm" onclick="go(\''+fam.id+'\')">Go to family \u2192</button>'+
+      '</div></div>';
+  }).join('')+'</div>';
+}
+
+function renderCmp(){
+  var el=document.getElementById('cmp-content');
+  if(!STATE.cmp.length){el.innerHTML='<div class="cmp-empty">No careers selected for comparison.<br><br>Open any career card and click "Add to compare".<br>Up to 6 careers can be compared side by side.</div>';return;}
+  var items=STATE.cmp.map(function(k){var r=fromKey(k);return r.fam&&r.c?{k:k,fam:r.fam,c:r.c}:null;}).filter(Boolean);
+  var rows=[
+    ['Career',items.map(function(x){return '<strong>'+x.c[0]+'</strong>';})],
+    ['Family',items.map(function(x){return x.fam.icon+' '+x.fam.name;})],
+    ['Stream',items.map(function(x){return '<span class="sbadge '+SCl(x.c[STREAM])+'">'+x.c[STREAM]+'</span>';})],
+    ['Feasibility',items.map(function(x){return x.c[F]+'/5';})],
+    ['Interest fit',items.map(function(x){return x.c[I]+'/5';})],
+    ['Earning power',items.map(function(x){return x.c[E]+'/5';})],
+    ['AI safety',items.map(function(x){return ailbl(x.c[A]);})],
+    ['Entrance',items.map(function(x){return x.c[ENTRANCE];})],
+    ['Duration',items.map(function(x){return x.c[DURATION];})],
+    ['Cost',items.map(function(x){return x.c[COST];})],
+    ['Earning range',items.map(function(x){return x.c[EARN];})],
+    ['Description',items.map(function(x){return '<span style="font-size:11px">'+x.c[DESC]+'</span>';})],
+    ['AI impact',items.map(function(x){return '<span style="font-size:11px">'+x.c[AINOTE]+'</span>';})],
+    ['Remove',items.map(function(x){return '<button class="cmp-rem" onclick="addCmp(\''+x.k+'\');renderCmp()">\u2715 Remove</button>';})],
+  ];
+  el.innerHTML='<table class="cmp-table"><thead><tr><th style="width:100px">Metric</th>'+items.map(function(x){return '<th>'+x.c[0].split('-')[0].trim()+'</th>';}).join('')+'</tr></thead><tbody>'+rows.map(function(r){return '<tr><td><strong>'+r[0]+'</strong></td>'+r[1].map(function(cell){return '<td>'+cell+'</td>';}).join('')+'</tr>';}).join('')+'</tbody></table>';
+}
+
+// ── ACTIONS ───────────────────────────────────────────────────────────────────
+function toggle(k){
+  var el=document.getElementById('cc-'+k);if(!el)return;
+  var open=el.classList.toggle('open');
+  STATE.openCards[k]=open;
+  var xi=el.querySelector('.xi');if(xi)xi.textContent=open?'\u25b4':'\u25be';
+}
+function fav(k){
+  var idx=STATE.favs.indexOf(k);
+  if(idx>-1)STATE.favs.splice(idx,1);else STATE.favs.push(k);
+  saveState();updateFavCount();
+  var on=STATE.favs.includes(k);
+  var el=document.getElementById('cc-'+k);
+  if(el){
+    el.classList.toggle('fav',on);
+    el.querySelectorAll('.fvb').forEach(function(b){b.classList.toggle('on',on);});
+    el.querySelectorAll('.btn-fav2').forEach(function(b){b.classList.toggle('on',on);b.innerHTML=' \u2605 '+(on?'Starred':'Star this');});
+  }
+}
+function addCmp(k){
+  var idx=STATE.cmp.indexOf(k);
+  if(idx>-1)STATE.cmp.splice(idx,1);
+  else if(STATE.cmp.length<6)STATE.cmp.push(k);
+  else{alert('Max 6 careers in compare. Remove one first.');return;}
+  saveState();
+  if(STATE.view==='careers')renderCareers();
+  else if(STATE.view==='search')renderSearch();
+}
+function saveNote(k){var ta=document.getElementById('note-'+k);if(ta){STATE.notes[k]=ta.value;saveState();}}
+
+// ── SEARCH ────────────────────────────────────────────────────────────────────
+function onSearch(){
+  STATE.search=document.getElementById('srch').value;
+  STATE.topOnly=false;
+  if(!STATE.search){if(STATE.activeFamily==='__all')showView('all');else showView('careers');return;}
+  STATE.view='search';STATE.activeFamily='__all';setSBActive('__all');
+  setFH('&#128269;','Search: "'+STATE.search+'"','Matching careers across all 28 families','searching...');
+  showView('search');
+}
+
+// ── FILTER CONTROLS ───────────────────────────────────────────────────────────
+document.getElementById('stream-chips').addEventListener('click',function(e){
+  var btn=e.target.closest('.chip');if(!btn||!btn.dataset.v)return;
+  document.querySelectorAll('#stream-chips .chip').forEach(function(b){b.classList.remove('on');});
+  btn.classList.add('on');STATE.streamFilter=btn.dataset.v;STATE.topOnly=false;
+  if(STATE.view==='careers')renderCareers();else if(STATE.view==='search')renderSearch();
+});
+document.getElementById('ai-chips').addEventListener('click',function(e){
+  var btn=e.target.closest('.chip');if(!btn||!btn.dataset.v)return;
+  document.querySelectorAll('#ai-chips .chip').forEach(function(b){b.classList.remove('on');});
+  btn.classList.add('on');STATE.aiFilter=btn.dataset.v;STATE.topOnly=false;
+  if(STATE.view==='careers')renderCareers();else if(STATE.view==='search')renderSearch();
+});
+function filterTop(){
+  STATE.topOnly=true;STATE.search='';document.getElementById('srch').value='';
+  STATE.view='search';STATE.activeFamily='__all';setSBActive('__all');
+  setFH('\u2605','Top picks matched to her skills and situation','Bharatanatyam \u00b7 Veena \u00b7 Mandala art \u00b7 Karnataka \u00b7 Strong academics \u00b7 Government-school family','');
+  showView('search');
+}
+function clearFilters(){
+  STATE.streamFilter='all';STATE.aiFilter='all';STATE.search='';STATE.topOnly=false;
+  document.getElementById('srch').value='';document.getElementById('scount').textContent='';
+  document.querySelectorAll('#stream-chips .chip').forEach(function(b,i){b.classList.toggle('on',i===0);});
+  document.querySelectorAll('#ai-chips .chip').forEach(function(b,i){b.classList.toggle('on',i===0);});
+  if(STATE.activeFamily==='__all')showView('all');else showView('careers');
+}
+document.addEventListener('keydown',function(e){
+  if(e.key==='Escape')clearFilters();
+  if((e.ctrlKey||e.metaKey)&&e.key==='f'){e.preventDefault();document.getElementById('srch').focus();}
+});
+
+// ── SIDEBAR TOGGLE (mobile) ───────────────────────────────────────────────────
+function openSidebar(){
+  document.getElementById('sb').classList.add('open');
+  document.getElementById('sb-overlay').classList.add('show');
+  document.body.style.overflow='hidden';
+}
+function closeSidebar(){
+  document.getElementById('sb').classList.remove('open');
+  document.getElementById('sb-overlay').classList.remove('show');
+  document.body.style.overflow='';
+}
+// Swipe left on sidebar to close
+(function(){
+  var startX=0,startY=0,dragging=false;
+  document.getElementById('sb').addEventListener('touchstart',function(e){
+    startX=e.touches[0].clientX;startY=e.touches[0].clientY;dragging=true;
+  },{passive:true});
+  document.getElementById('sb').addEventListener('touchmove',function(e){
+    if(!dragging)return;
+    var dx=e.touches[0].clientX-startX,dy=e.touches[0].clientY-startY;
+    if(Math.abs(dx)>Math.abs(dy)&&dx<-40){closeSidebar();dragging=false;}
+  },{passive:true});
+  document.getElementById('sb').addEventListener('touchend',function(){dragging=false;},{passive:true});
+})();
+
+// ── MOBILE BOTTOM TABS ────────────────────────────────────────────────────────
+function mobileTo(v){
+  document.querySelectorAll('.mt-btn').forEach(function(b){b.classList.remove('act');});
+  var btn=document.getElementById('mt-'+v);if(btn)btn.classList.add('act');
+  if(v==='top'){filterTop();}
+  else{showView(v);}
+}
+function setMobileTab(v){
+  document.querySelectorAll('.mt-btn').forEach(function(b){b.classList.remove('act');});
+  var btn=document.getElementById('mt-'+v);if(btn)btn.classList.add('act');
+}
+
+// ── MASTER RESET ─────────────────────────────────────────────────────────────
+function masterReset(){
+  if(!confirm('This will clear ALL your choices for Manasvi — shortlist, rejections, stars, notes, comparisons and comments.\n\nThis cannot be undone. Continue?'))return;
+  ['cg-favs','cg-notes','cg-cmp','cg-decisions','cg-ranks'].forEach(function(k){localStorage.removeItem(k);});
+  STATE.favs=[];STATE.notes={};STATE.cmp=[];STATE.decisions={};STATE.ranks=[];
+  STATE.openCards={};
+  updateFavCount();updateDecisionCounts();
+  closeSidebar();
+  if(STATE.view==='careers')renderCareers();
+  else if(STATE.view==='search')renderSearch();
+  else if(STATE.view==='sl'||STATE.view==='rj'||STATE.view==='fav')showView('all');
+  else renderAllFamilies();
+  alert('All choices cleared. Starting fresh for Manasvi!');
+}
+
+// ── DECISION FUNCTIONS ────────────────────────────────────────────────────────
+function setDecision(k,status){
+  var prev=STATE.decisions[k]||{status:null,comment:''};
+  var prevStatus=prev.status;
+  // Remove from ranks if previously shortlisted
+  if(prevStatus==='sl'){var ri=STATE.ranks.indexOf(k);if(ri>-1)STATE.ranks.splice(ri,1);}
+  if(status===null){delete STATE.decisions[k];}
+  else{
+    STATE.decisions[k]={status:status,comment:prev.comment||''};
+    if(status==='sl'&&!STATE.ranks.includes(k))STATE.ranks.push(k);
+  }
+  saveState();updateDecisionCounts();
+  // Refresh current view
+  if(STATE.view==='careers')renderCareers();
+  else if(STATE.view==='search')renderSearch();
+  else if(STATE.view==='sl')renderShortlist();
+  else if(STATE.view==='rj')renderRejected();
+}
+function saveDecComment(k){
+  var inp=document.getElementById('dcmt-'+k);
+  if(!inp)return;
+  if(!STATE.decisions[k])STATE.decisions[k]={status:null,comment:''};
+  STATE.decisions[k].comment=inp.value;
+  saveState();
+}
+function moveRank(k,dir){
+  var idx=STATE.ranks.indexOf(k);
+  if(idx===-1)return;
+  var newIdx=idx+dir;
+  if(newIdx<0||newIdx>=STATE.ranks.length)return;
+  STATE.ranks.splice(idx,1);STATE.ranks.splice(newIdx,0,k);
+  saveState();renderShortlist();
+}
+function renderShortlist(){
+  var el=document.getElementById('sl-content');
+  var slKeys=STATE.ranks.filter(function(k){return STATE.decisions[k]&&STATE.decisions[k].status==='sl';});
+  if(!slKeys.length){
+    el.innerHTML='<div class="fav-empty">\u2713 No shortlisted careers yet.<br><br>Click the green <strong>Shortlist</strong> button on any career card to add it here.<br>You can then drag to re-order priority rankings.</div>';
+    return;
+  }
+  el.innerHTML=slKeys.map(function(k,idx){
+    var r=fromKey(k);if(!r.fam||!r.c)return '';
+    var c=r.c,fam=r.fam,dec=STATE.decisions[k]||{};
+    return '<div class="sl-card-wrap">'+
+      '<div class="sl-rank-col">'+
+      '<div class="sl-rank-num">'+(idx+1)+'</div>'+
+      '<div class="sl-rank-btns">'+
+      '<button class="sl-rank-btn" onclick="moveRank(\''+k+'\',-1)" title="Move up">\u25b2</button>'+
+      '<button class="sl-rank-btn" onclick="moveRank(\''+k+'\',1)" title="Move down">\u25bc</button>'+
+      '</div></div>'+
+      '<div class="sl-body">'+
+      '<div class="sl-name">'+c[0]+'</div>'+
+      '<div class="sl-fam">'+fam.icon+' '+fam.name+' \u00b7 '+c[STREAM]+' stream</div>'+
+      '<div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center">'+
+      bars(c[F],c[I],c[E],c[A])+ailbl(c[A])+
+      '</div>'+
+      '<div style="font-size:11px;color:#6B7280;line-height:1.5;margin-top:5px">'+
+      '<strong>Entrance:</strong> '+c[ENTRANCE]+' &nbsp;&middot;&nbsp; <strong>Duration:</strong> '+c[DURATION]+'<br>'+
+      '<strong>Cost:</strong> '+c[COST]+' &nbsp;&middot;&nbsp; <strong>Earning:</strong> '+c[EARN]+
+      '</div>'+
+      (dec.comment?'<div class="sl-comment">\ud83d\udcac '+dec.comment+'</div>':'')+
+      '<div class="sl-acts">'+
+      '<button class="btn-sm" onclick="go(\''+fam.id+'\')">Go to family \u2192</button>'+
+      '<button class="btn-sm" style="color:#DC2626;border-color:#FCA5A5" onclick="setDecision(\''+k+'\',\'rj\')">\u2717 Move to rejected</button>'+
+      '<button class="btn-sm" onclick="setDecision(\''+k+'\',null)">\u21ba Clear decision</button>'+
+      '</div></div></div>';
+  }).join('');
+}
+function renderRejected(){
+  var el=document.getElementById('rj-content');
+  var rjKeys=Object.keys(STATE.decisions).filter(function(k){return STATE.decisions[k].status==='rj';});
+  if(!rjKeys.length){
+    el.innerHTML='<div class="fav-empty">\u2717 No rejected careers yet.<br><br>Click the red <strong>Reject</strong> button on any career card to send it here.</div>';
+    return;
+  }
+  el.innerHTML=rjKeys.map(function(k){
+    var r=fromKey(k);if(!r.fam||!r.c)return '';
+    var c=r.c,fam=r.fam,dec=STATE.decisions[k]||{};
+    return '<div class="rj-card-wrap">'+
+      '<div style="font-size:20px;flex-shrink:0">\u274c</div>'+
+      '<div class="rj-body">'+
+      '<div class="rj-name">'+c[0]+'</div>'+
+      '<div class="rj-fam">'+fam.icon+' '+fam.name+' \u00b7 '+c[STREAM]+' stream</div>'+
+      (dec.comment?'<div class="rj-comment">Reason: '+dec.comment+'</div>':'')+
+      '<div style="display:flex;gap:6px;margin-top:6px;flex-wrap:wrap">'+
+      '<button class="btn-sm" style="color:#15803D;border-color:#BBF7D0" onclick="setDecision(\''+k+'\',\'sl\')">\u2713 Move to shortlist</button>'+
+      '<button class="btn-sm" onclick="setDecision(\''+k+'\',null)">\u21ba Reinstate</button>'+
+      '</div></div></div>';
+  }).join('');
+}
+function exportDecisions(){
+  var slKeys=STATE.ranks.filter(function(k){return STATE.decisions[k]&&STATE.decisions[k].status==='sl';});
+  var lines=['CAREER OPTIONS FOR MANASVI','Generated: '+new Date().toLocaleDateString('en-IN'),'','=== SHORTLISTED CAREERS (Priority Order) ===',''];
+  slKeys.forEach(function(k,idx){
+    var r=fromKey(k);if(!r.c)return;
+    var dec=STATE.decisions[k]||{};
+    lines.push('#'+(idx+1)+' '+r.c[0]);
+    lines.push('  Family: '+r.fam.name+' | Stream: '+r.c[STREAM]);
+    lines.push('  Feasibility: '+r.c[F]+'/5 | Interest: '+r.c[I]+'/5 | Earning: '+r.c[E]+'/5 | AI Safety: '+r.c[A]+'/5');
+    lines.push('  Entrance: '+r.c[ENTRANCE]);
+    lines.push('  Duration: '+r.c[DURATION]+' | Cost: '+r.c[COST]);
+    lines.push('  Earning range: '+r.c[EARN]);
+    if(dec.comment)lines.push('  Comment: '+dec.comment);
+    var n=STATE.notes[k];if(n)lines.push('  Notes: '+n);
+    lines.push('');
+  });
+  var rjKeys=Object.keys(STATE.decisions).filter(function(k){return STATE.decisions[k].status==='rj';});
+  if(rjKeys.length){
+    lines.push('','=== REJECTED CAREERS ===','');
+    rjKeys.forEach(function(k){
+      var r=fromKey(k);if(!r.c)return;
+      var dec=STATE.decisions[k]||{};
+      lines.push('- '+r.c[0]+' ('+r.fam.name+')');
+      if(dec.comment)lines.push('  Reason: '+dec.comment);
+    });
+  }
+  var blob=new Blob([lines.join('\n')],{type:'text/plain'});
+  var a=document.createElement('a');a.href=URL.createObjectURL(blob);
+  a.download='Manasvi_Career_Shortlist.txt';a.click();
+}
+
+// ── START ─────────────────────────────────────────────────────────────────────
+buildSidebar();updateFavCount();updateDecisionCounts();showView('all');setMobileTab('all');
+</script>
+</body>
+</html>
